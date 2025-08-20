@@ -1,0 +1,490 @@
+
+{
+  "nav": {
+    "content": "المحتوى و On-Page",
+    "keywords": "الكلمات الرئيسية والاستراتيجية",
+    "advanced": "متقدم وتقني",
+    "quickstart": "دليل المستخدم"
+  },
+  "header": {
+    "title": "أدوات تحسين محركات البحث (SEO) باستخدام Gemini API",
+    "subtitle": "قائمة كاملة بأدوات SEO المحتملة التي يمكن تعزيزها بقوة Gemini API، مما يغير استراتيجية المحتوى وإنشائه وتحسينه."
+  },
+  "search": {
+    "placeholder": "ابحث عن أداة...",
+    "noResults": "لم يتم العثور على أدوات لـ \"{{searchTerm}}\"."
+  },
+  "buttons": {
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "saved": "تم الحفظ!"
+  },
+  "comingSoon": "قريباً",
+  "breadcrumb": {
+    "home": "الرئيسية"
+  },
+  "lastResults": {
+    "title": "آخر العناوين التي تم إنشاؤها",
+    "editAndGenerate": "تحرير وإنشاء المزيد",
+    "clear": "مسح النتائج",
+    "score": "النتيجة"
+  },
+  "settings": {
+    "title": "إعدادات مفتاح API",
+    "subtitle": "إدارة اتصالك بواجهة برمجة تطبيقات Gemini بشكل آمن.",
+    "leftTitle": "أطلق العنان للقوة الكاملة",
+    "leftDescription": "يتم تخزين مفتاح API الخاص بك بشكل آمن في التخزين المحلي للمتصفح ولا يتم إرساله أبدًا إلى خوادمنا. إنه مفتاحك الخاص للاتصال مباشرة بذكاء Google الاصطناعي.",
+    "geminiKeyLabel": "مفتاح Google Gemini API الخاص بك",
+    "geminiKeyPlaceholder": "أدخل مفتاح API الخاص بك هنا",
+    "keyIsSet": "مفتاح API معين وصالح.",
+    "keyStorageInfo": "يتم تخزين مفتاحك في متصفحك فقط.",
+    "getKeyLink": "احصل على مفتاح API الخاص بك من Google AI Studio",
+    "clearKey": "مسح المفتاح",
+    "showKey": "إظهار",
+    "hideKey": "إخفاء"
+  },
+  "footer": {
+    "tagline": "عزز SEO الخاص بك مجانًا باستخدام الذكاء الاصطناعي",
+    "tools": {
+      "title": "أدوات مجانية أساسية",
+      "tool1": "مولد عناوين SEO",
+      "tool2": "محسن الوصف الميتا",
+      "tool3": "أداة تجميع الكلمات المفتاحية",
+      "tool4": "مولد الكلمات المفتاحية LSI",
+      "tool5": "محلل العناوين"
+    },
+    "pages": {
+      "title": "صفحات مهمة",
+      "privacy": "سياسة الخصوصية",
+      "terms": "الشروط والأحكام",
+      "contact": "اتصل بنا",
+      "about": "معلومات عنا"
+    },
+    "copyright": "جميع حقوق النشر محفوظة لـ abuAissa (أدوات SEO مجانية مع Gemini API)"
+  },
+   "userGuide": {
+    "backToTools": "العودة إلى جميع الأدوات",
+    "mainTitle": "اطلق العنان لقوة الذكاء الاصطناعي: دليلك الشامل لأدوات تحسين محركات البحث باستخدام Gemini API",
+    "mainSubtitle": "اكتشف كيفية استغلال القدرات المتقدمة لـ Google Gemini API لإحداث ثورة في استراتيجية المحتوى الخاصة بك، وتسريع الإبداع، والهيمنة على ترتيب محركات البحث.",
+    "welcome": "مرحباً بك في مساعدك الاستراتيجي لتحسين محركات البحث. تستفيد هذه المجموعة من التطبيقات من قوة نماذج اللغة الكبيرة من Google Gemini لتوفير مجموعة أدوات شاملة لكل مرحلة من مراحل دورة حياة المحتوى الخاص بك. سواء كنت محترفاً متمرساً في تحسين محركات البحث أو مبتدئاً، سيرشدك هذا الدليل خلال كيفية استخدام هذه الأدوات لتحقيق نتائج استثنائية. 🚀",
+    "howItWorks": {
+      "title": "كيف يعمل: عملية التعاون مع الذكاء الاصطناعي",
+      "step1": {
+        "title": "اختر أداتك",
+        "description": "انتقل إلى الأداة المحددة التي تحتاجها من الصفحة الرئيسية أو القائمة الرئيسية."
+      },
+      "step2": {
+        "title": "قدم مدخلاتك",
+        "description": "تحتوي كل أداة على نموذج بحقول مصممة لوظيفتها. املأ التفاصيل، مثل الكلمات المفتاحية أو الجمهور المستهدف أو الموضوع. <strong>كلما قدمت سياقاً أكثر، كانت النتيجة أكثر تخصصاً.</strong>"
+      },
+      "step3": {
+        "title": "ابدأ التوليد",
+        "description": "انقر على زر \"توليد\". يرسل تطبيقنا طلبك، مع موجه متخصص، إلى Gemini API."
+      },
+      "step4": {
+        "title": "استلم النتائج المدعومة بالذكاء الاصطناعي",
+        "description": "يعالج Gemini الطلب وينتج محتوى عالي الجودة ومحسّن، والذي يُعرض لك لاستخدامه."
+      }
+    },
+    "tableHeaders": {
+      "toolName": "اسم الأداة",
+      "function": "الوظيفة"
+    },
+    "category1": {
+      "title": "إتقان المحتوى الداخلي وأساسيات تحسين محركات البحث",
+      "description": "هذه الفئة هي أساسك للنجاح. تُحسن هذه الأدوات العناصر الأساسية لأي صفحة ويب، مما يضمن إحداث انطباع مذهل أول لدى كل من المستخدمين ومحركات البحث، وهو أمر بالغ الأهمية لتحسين معدلات النقر (CTR) والمشاركة في الصفحة.",
+      "example": {
+        "title": "مثال في العمل: مولد عناوين تحسين محركات البحث",
+        "inputLabel": "المدخل:",
+        "input": "قدم كلمة مفتاحية أساسية (مثل \"أنظمة الأمان المنزلي الذكية\") وجمهوراً مستهدفاً (مثل \"أصحاب المنازل الجدد\").",
+        "analysisLabel": "تحليل Gemini:",
+        "analysis": "يحلل الذكاء الاصطناعي مدخلاتك وينتج تنويعات متعددة للعناوين تدمج أفضل ممارسات تحسين محركات البحث، مثل عدد الأحرف ووضع الكلمات المفتاحية، إلى جانب المحفزات النفسية لجذب النقرات.",
+        "outputLabel": "المخرج:",
+        "output": "ستتلقى قائمة بالعناوين، كل منها بنتيجة تحسين محركات البحث وعدد الأحرف وتحليل لاستراتيجيتها."
+      },
+      "otherTools": "أدوات أخرى في هذه الفئة:",
+      "tool1": {
+        "function": "ينشئ أوصافاً جذابة تعمل كإعلانات مصغرة لصفحتك في SERP."
+      },
+      "tool2": {
+        "function": "ينشئ عناوين URL قصيرة وغنية بالكلمات المفتاحية وسهلة الاستخدام."
+      },
+      "tool3": {
+        "function": "ينتج نصاً بديلاً وصفياً للصور، مما يحسن إمكانية الوصول ورؤية البحث بالصور."
+      }
+    },
+    "category2": {
+      "title": "الهيمنة على البحث بالكلمات المفتاحية واستراتيجية المحتوى",
+      "description": "اعثر على ما يبحث عنه جمهورك وافهم المشهد التنافسي. تساعدك هذه الأدوات، المدعومة بقاعدة معرفة Gemini الواسعة، على اكتشاف الكلمات المفتاحية عالية الإمكانات وبناء استراتيجية محتوى تستهدف نية المستخدم بفعالية.",
+      "example": {
+        "title": "مثال في العمل: مولد الكلمات المفتاحية LSI",
+        "intro": "لإنشاء سلطة موضوعية، تحتاج إلى استخدام مصطلحات مترابطة دلالياً. بدلاً من التخمين، استخدم هذه الأداة:",
+        "inputLabel": "المدخل:",
+        "input": "أدخل كلمة مفتاحية أساسية، مثل \"الصيام المتقطع\".",
+        "analysisLabel": "تحليل Gemini:",
+        "analysis": "يستفيد الذكاء الاصطناعي من رسم المعرفة الواسع الخاص به لمحاكاة تحليل عميق للموضوع. يحدد المفاهيم ذات الصلة والكيانات والموضوعات الفرعية والأسئلة الشائعة التي تحدد الموضوع بشكل شامل.",
+        "outputLabel": "المخرج:",
+        "output": "تحصل على قائمة مصنفة من كلمات وعبارات الفهرسة الدلالية الكامنة (LSI) (مثل \"الالتهام الذاتي\"، \"طريقة 16/8\"، \"فوائد الصيام\"، \"ما يكسر الصيام\") لنسجها في محتواك، مما يشير إلى عمقه وصلته بـ Google."
+      },
+      "otherTools": "أدوات أخرى في هذه الفئة:",
+      "tool1": {
+        "function": "يجمع قائمة من الكلمات المفتاحية في مجموعات موضوعية محكمة، مثالية لتخطيط هيكل الموقع."
+      },
+      "tool2": {
+        "function": "ينتج أسئلة على نمط \"الأشخاص يسألون أيضاً\" متعلقة بكلمتك المفتاحية."
+      },
+      "tool3": {
+        "function": "يحدد الكلمات المفتاحية التي يترتب عليها منافسوك ولا تترتب عليها."
+      }
+    },
+    "category3": {
+      "title": "تبسيط تخطيط المحتوى والإبداع عالي السرعة",
+      "description": "انتقل من الفكرة إلى المسودة النهائية أسرع من أي وقت مضى. ✍️ تربط هذه الفئة بين الفكرة والتنفيذ، مما يساعدك على العصف الذهني للمواضيع وهيكلة المقالات وإنتاج مسودات عالية الجودة موجهة بأفضل ممارسات تحسين محركات البحث.",
+      "example": {
+        "title": "مثال في العمل: مولد مخطط المدونة",
+        "intro": "المقال جيد التنظيم أمر بالغ الأهمية للقابلية للقراءة وزحف محركات البحث. تبني لك هذه الأداة ذلك الهيكل.",
+        "inputLabel": "المدخل:",
+        "input": "قدم موضوعك/عنوانك الرئيسي (مثل \"الدليل الشامل لزراعة الحاويات للمبتدئين\").",
+        "analysisLabel": "تحليل Gemini:",
+        "analysis": "يعمل الذكاء الاصطناعي كاستراتيجي محتوى خبير. يصمم مخططاً منظماً هرمياً وودود لتحسين محركات البحث، بما في ذلك مقدمة وعناوين <code>&lt;h2&gt;</code> و<code>&lt;h3&gt;</code> منطقية ونقاط حديث رئيسية وخاتمة وقسم الأسئلة الشائعة.",
+        "outputLabel": "المخرج:",
+        "output": "تتلقى مخططاً مفصلاً وكاملاً يعمل كخريطة طريق لأي كاتب، مما يضمن أن تكون القطعة النهائية شاملة ومنظمة جيداً."
+      },
+      "otherTools": "أدوات أخرى في هذه الفئة:",
+      "tool1": {
+        "function": "ينشئ مسودة مقال كاملة ومكتوبة جيداً بناءً على موضوعك ومخططك."
+      },
+      "tool2": {
+        "function": "يساعد في تنقيح المحتوى الموجود أو توضيح نقاط محددة."
+      }
+    },
+    "category4": {
+      "title": "الأدوات المتقدمة وتحسين محركات البحث التقني",
+      "description": "تحدث بلغة محركات البحث. تركز هذه الفئة على إنتاج البيانات المهيكلة (ترميز المخطط)، والتي تساعد محركات البحث على فهم سياق محتواك على مستوى أعمق. يمكن أن يفتح هذا مقتطفات غنية ملفتة للنظر في نتائج البحث، مما يجعل قوائمك تبرز.",
+      "example": {
+        "title": "مثال في العمل: مولد مخطط الأسئلة الشائعة",
+        "inputLabel": "المدخل:",
+        "input": "ببساطة اكتب أو الصق أزواج الأسئلة والأجوبة في واجهة الأداة.",
+        "outputLabel": "مخرج فوري:",
+        "output": "تولد الأداة تلقائياً كود مخطط <code>JSON-LD</code> المطلوب بالتنسيق الصحيح، جاهز للتنفيذ.",
+        "resultLabel": "النتيجة:",
+        "result": "انسخ الكود المولد وأضفه إلى قسم <code>&lt;head&gt;</code> في صفحتك. هذا يزيد من فرصك في ظهور أسئلتك الشائعة مباشرة في نتائج البحث، مما يزيد من مساحتك في SERP."
+      },
+      "otherTools": "أدوات أخرى في هذه الفئة:",
+      "tool1": {
+        "function": "ينشئ بيانات مهيكلة لمنشورات ومقالات مدونتك."
+      },
+      "tool2": {
+        "function": "يصيغ الأدلة خطوة بخطوة للحصول على نتائج غنية على Google."
+      },
+      "tool3": {
+        "function": "ينتج ترميزاً لمنتجات التجارة الإلكترونية، مما يتيح السعر والتقييم في نتائج البحث."
+      }
+    },
+    "bestPractices": {
+      "title": "أفضل الممارسات لتعظيم نتائجك",
+      "tip1": {
+        "title": "قدم سياقاً غنياً",
+        "description": "جودة مخرجات الذكاء الاصطناعي تتناسب طردياً مع جودة مدخلاتك. استخدم حقول الجمهور المستهدف ونبرة الصوت والحقول الاختيارية الأخرى. كلما أعطيت تفاصيل أكثر، كانت النتائج أكثر دقة وفعالية."
+      },
+      "tip2": {
+        "title": "الإشراف البشري أساسي",
+        "description": "تعامل مع الذكاء الاصطناعي كمساعد طيار قوي، وليس طيارًا آلياً. راجع دائماً المحتوى المولد وتحقق من الحقائق وصقله ليتناسب مع صوت علامتك التجارية الفريد، وأضف رؤى شخصية، وتأكد من الدقة الكاملة."
+      },
+      "tip3": {
+        "title": "حدد صوتك",
+        "description": "قبل إنتاج محتوى طويل، وجّه الذكاء الاصطناعي بشأن النبرة المرغوبة. استخدم أوصافاً مثل \"مهني وموثوق\"، \"ظريف وغير رسمي\"، \"متعاطف وداعم\"، أو \"تقني ودقيق\"."
+      },
+      "tip4": {
+        "title": "كرر وجرّب",
+        "description": "لا تخف من تشغيل موجه عدة مرات مع تنويعات طفيفة. جرّب أدوات وزوايا مختلفة لنفس المهمة. هذا هو مفتاح إطلاق الأفكار الإبداعية واكتشاف استراتيجيات محتوى جديدة."
+      }
+    }
+  },
+  "categories": {
+    "blogSeoTools": {
+      "title": "أدوات تحسين محركات البحث للمدونات",
+      "subcategories": {
+        "titleGenerators": {
+          "title": "مولدات العناوين الرئيسية",
+          "tools": {
+            "seoTitleGenerator": { "name": "مولد عناوين SEO", "description": "إنشاء عناوين محسّنة بالكلمات الرئيسية المستهدفة" },
+            "headlineAnalyzer": { "name": "محلل العناوين", "description": "تقييم العناوين من حيث SEO وإمكانية التفاعل" },
+            "abTitleVariations": { "name": "اختلافات عناوين A/B", "description": "إنشاء خيارات متعددة للعناوين لاختبارها" },
+            "longTailTitleGenerator": { "name": "مولد عناوين الكلمات الطويلة", "description": "إنشاء عناوين محددة وذات منافسة منخفضة" },
+            "emotionalTitleGenerator": { "name": "مولد العناوين العاطفية", "description": "عناوين ذات محفزات نفسية" },
+            "listicleTitleGenerator": { "name": "مولد عناوين القوائم", "description": "تنسيقات \"أفضل 10\"، \"أفضل 5\"، \"الدليل الشامل\"" },
+            "questionBasedTitleGenerator": { "name": "مولد العناوين القائمة على الأسئلة", "description": "عناوين \"كيف\"، \"ما هو\"، \"لماذا\"" }
+          }
+        },
+        "metaDescriptionTools": {
+          "title": "أدوات الوصف الميتا",
+          "tools": {
+            "metaDescriptionGenerator": { "name": "مولد الوصف الميتا", "description": "أوصاف جذابة مع الكلمات الرئيسية" },
+            "metaDescriptionOptimizer": { "name": "محسن الوصف الميتا", "description": "تحسين الأوصاف الحالية لزيادة نسبة النقر إلى الظهور" },
+            "ctaMetaDescriptionCreator": { "name": "منشئ وصف ميتا مع دعوة للعمل", "description": "أوصاف تركز على الإجراء" },
+            "localMetaDescriptionGenerator": { "name": "مولد الوصف الميتا المحلي", "description": "أوصاف تستند إلى الموقع" },
+            "ecommerceMetaGenerator": { "name": "مولد ميتا للتجارة الإلكترونية", "description": "عناوين وأوصاف تركز على المنتج" }
+          }
+        },
+        "urlSlugOptimization": {
+          "title": "تحسين URL والروابط الدائمة",
+          "tools": {
+            "seoSlugGenerator": { "name": "مولد الروابط الدائمة المحسنة لمحركات البحث", "description": "روابط URL نظيفة وغنية بالكلمات الرئيسية" },
+            "slugVariationsGenerator": { "name": "مولد اختلافات الروابط الدائمة", "description": "خيارات متعددة لـ URL" },
+            "breadcrumbTextGenerator": { "name": "مولد نص مسار التنقل", "description": "نص سهل للتنقل" }
+          }
+        }
+      }
+    },
+    "socialMediaSeoTools": {
+      "title": "أدوات تحسين محركات البحث لمنشورات التواصل الاجتماعي",
+      "subcategories": {
+        "facebookTools": {
+          "title": "أدوات فيسبوك",
+          "tools": {
+            "facebookPostGenerator": { "name": "مولد منشورات فيسبوك", "description": "أنشئ منشورات جذابة لصفحتك" },
+            "facebookAdHeadlineOptimizer": { "name": "محسن عناوين إعلانات فيسبوك", "description": "تحسين العناوين للحملات الإعلانية" },
+            "facebookPageBioGenerator": { "name": "مولد سيرة ذاتية لصفحة فيسبوك", "description": "صياغة سيرة ذاتية جذابة لصفحتك" }
+          }
+        },
+        "instagramTools": {
+          "title": "أدوات انستغرام",
+          "tools": {
+            "instagramCaptionSeoOptimizer": { "name": "محسن SEO لتعليقات انستغرام", "description": "كتابة تعليقات جذابة وغنية بالكلمات الرئيسية" },
+            "instagramReelsTitleHashtagGenerator": { "name": "مولد عناوين وهاشتاجات لـ Instagram Reels", "description": "تحسين مقاطع Reels الخاصة بك للاكتشاف" },
+            "instagramBioSeoAssistant": { "name": "مساعد SEO لسيرة انستغرام", "description": "إنشاء سيرة ذاتية قابلة للبحث وجذابة" }
+          }
+        },
+        "youtubeTools": {
+          "title": "أدوات يوتيوب",
+          "tools": {
+            "youtubeVideoDescriptionGenerator": { "name": "مولد وصف فيديو يوتيوب", "description": "إنشاء أوصاف فيديو صديقة لمحركات البحث" },
+            "youtubeChannelNameIdeas": { "name": "أفكار لأسماء قنوات يوتيوب", "description": "ابتكار أسماء قنوات جذابة" },
+            "youtubeVideoTitleOptimizer": { "name": "محسن عناوين فيديو يوتيوب", "description": "تحسين عناوين الفيديو للنقرات والمشاهدات" },
+            "youtubeShortsHashtagGenerator": { "name": "مولد هاشتاجات لـ YouTube Shorts", "description": "البحث عن هاشتاجات رائجة لمقاطع Shorts" }
+          }
+        },
+        "otherPlatforms": {
+          "title": "منصات أخرى",
+          "tools": {
+            "twitterXHeadlineGenerator": { "name": "مولد عناوين لتويتر/X", "description": "صياغة خطافات فيروسية للتغريدات والخيوط" },
+            "linkedinPostSeoTool": { "name": "أداة SEO لمنشورات لينكدإن", "description": "تحسين المنشورات للوصول المهني" },
+            "pinterestPinDescriptionGenerator": { "name": "مولد وصف لمنشورات بينترست", "description": "كتابة أوصاف منشورات غنية بالكلمات الرئيسية" },
+            "quoraAnswerSeoOptimizer": { "name": "محسن SEO لإجابات Quora", "description": "هيكلة الإجابات للظهور" },
+            "redditPostTitleFlairGenerator": { "name": "مولد عناوين وشارات لمنشورات Reddit", "description": "صياغة عناوين لـ subreddits محددة" },
+            "tumblrPostTagGenerator": { "name": "مولد وسوم لمنشورات Tumblr", "description": "إنشاء وسوم ذات صلة لمنشوراتك" }
+          }
+        },
+        "universalTools": {
+          "title": "أدوات عالمية",
+          "tools": {
+            "postPreviewSnippetGenerator": { "name": "مولد مقتطفات معاينة المنشور", "description": "تحسين معاينات روابط الوسائط الاجتماعية" }
+          }
+        }
+      }
+    },
+    "keywordResearchAnalysis": {
+      "title": "بحث وتحليل الكلمات المفتاحية",
+      "subcategories": {
+        "keywordGeneration": {
+          "title": "توليد الكلمات المفتاحية",
+          "tools": {
+            "lsiKeywordsGenerator": { "name": "مولد الكلمات المفتاحية LSI", "description": "كلمات مفتاحية ذات صلة دلالية" },
+            "longTailKeywordExpander": { "name": "موسع الكلمات المفتاحية الطويلة", "description": "توسيع الكلمات المفتاحية الأولية إلى عبارات" },
+            "questionKeywordsGenerator": { "name": "مولد الكلمات المفتاحية بصيغة سؤال", "description": "كلمات مفتاحية بأسلوب \"يسأل الناس أيضًا\"" },
+            "localKeywordsGenerator": { "name": "مولد الكلمات المفتاحية المحلية", "description": "مجموعات الموقع + الخدمة" },
+            "competitorKeywordsAnalyzer": { "name": "محلل الكلمات المفتاحية للمنافسين", "description": "استخراج الكلمات المفتاحية من محتوى المنافسين" },
+            "keywordClusteringTool": { "name": "أداة تجميع الكلمات المفتاحية", "description": "تجميع الكلمات المفتاحية ذات الصلة حسب النية" },
+            "seasonalKeywordsGenerator": { "name": "مولد الكلمات المفتاحية الموسمية", "description": "اقتراحات كلمات مفتاحية حساسة للوقت" }
+          }
+        },
+        "keywordAnalysis": {
+          "title": "تحليل الكلمات المفتاحية",
+          "tools": {
+            "keywordDifficultyEstimator": { "name": "مقدر صعوبة الكلمات المفتاحية", "description": "تحليل المنافسة بناءً على المحتوى" },
+            "searchIntentAnalyzer": { "name": "محلل نية البحث", "description": "تصنيف الكلمات المفتاحية حسب نية المستخدم" },
+            "commercialIntentDetector": { "name": "كاشف النية التجارية", "description": "تحديد الكلمات المفتاحية ذات نية الشراء" },
+            "keywordOpportunityFinder": { "name": "مكتشف فرص الكلمات المفتاحية", "description": "اكتشاف الثغرات في استراتيجية المحتوى" }
+          }
+        }
+      }
+    },
+    "contentPlanningCreation": {
+      "title": "تخطيط وإنشاء المحتوى",
+      "subcategories": {
+        "contentIdeasPlanning": {
+          "title": "أفكار وتخطيط المحتوى",
+          "tools": {
+            "articleIdeasGenerator": { "name": "مولد أفكار المقالات", "description": "اقتراحات مواضيع من الكلمات المفتاحية" },
+            "contentGapAnalyzer": { "name": "محلل فجوات المحتوى", "description": "العثور على المواضيع المفقودة في مجالك" },
+            "trendingTopicsGenerator": { "name": "مولد المواضيع الرائجة", "description": "المواضيع الشائعة الحالية" },
+            "faqGenerator": { "name": "مولد الأسئلة الشائعة", "description": "الأسئلة الشائعة لأي موضوع" },
+            "contentBriefCreator": { "name": "منشئ موجز المحتوى", "description": "تعليمات كتابة مفصلة" },
+            "topicClusterPlanner": { "name": "مخطط مجموعات المواضيع", "description": "استراتيجيات المحتوى الأساسية" },
+            "contentAngleGenerator": { "name": "مولد زوايا المحتوى", "description": "وجهات نظر فريدة حول المواضيع" }
+          }
+        },
+        "contentStructure": {
+          "title": "هيكل المحتوى",
+          "tools": {
+            "blogOutlineGenerator": { "name": "مولد مخطط المدونة", "description": "هياكل مقالات مفصلة" },
+            "headingGenerator": { "name": "مولد العناوين", "description": "اقتراحات H2، H3 للمواضيع" },
+            "tableOfContentsCreator": { "name": "منشئ جدول المحتويات", "description": "تنقل محتوى منظم" },
+            "introductionGenerator": { "name": "مولد المقدمات", "description": "بدايات مقالات جذابة" },
+            "conclusionGenerator": { "name": "مولد الخاتمات", "description": "نهايات مقالات قوية" },
+            "subheadingOptimizer": { "name": "محسن العناوين الفرعية", "description": "تحسين العناوين الحالية" }
+          }
+        },
+        "contentWritingEnhancement": {
+          "title": "كتابة وتحسين المحتوى",
+          "tools": {
+            "seoArticleWriter": { "name": "كاتب مقالات SEO", "description": "إنشاء مقالات كاملة" },
+            "contentExpander": { "name": "موسع المحتوى", "description": "توسيع المحتوى الحالي" },
+            "contentParaphraser": { "name": "معيد صياغة المحتوى", "description": "إعادة كتابة المحتوى للتفرد" },
+            "paragraphGenerator": { "name": "مولد الفقرات", "description": "فقرات خاصة بموضوع معين" },
+            "bulletPointGenerator": { "name": "مولد النقاط", "description": "تحويل النص إلى قوائم" },
+            "contentSummarizer": { "name": "ملخص المحتوى", "description": "إنشاء ملخصات من محتوى طويل" },
+            "contentToneAdjuster": { "name": "معدل نبرة المحتوى", "description": "مطابقة صوت وأسلوب العلامة التجارية" }
+          }
+        }
+      }
+    },
+    "contentOptimizationTools": {
+      "title": "أدوات تحسين المحتوى",
+      "subcategories": {
+        "textAnalysisImprovement": {
+          "title": "تحليل وتحسين النص",
+          "tools": {
+            "readabilityOptimizer": { "name": "محسن القراءة", "description": "تبسيط المحتوى المعقد" },
+            "keywordDensityOptimizer": { "name": "محسن كثافة الكلمات المفتاحية", "description": "موازنة استخدام الكلمات المفتاحية" },
+            "contentQualityScorer": { "name": "مقيم جودة المحتوى", "description": "تقييم المحتوى بناءً على E-A-T" },
+            "duplicateContentDetector": { "name": "كاشف المحتوى المكرر", "description": "تحديد أقسام المحتوى المتشابهة" },
+            "contentFreshnessAnalyzer": { "name": "محلل حداثة المحتوى", "description": "اقتراح تحديثات للمحتوى" },
+            "eatContentEnhancer": { "name": "محسن محتوى E-A-T", "description": "تحسين الخبرة والسلطة والثقة" }
+          }
+        },
+        "seoContentAnalysis": {
+          "title": "تحليل محتوى SEO",
+          "tools": {
+            "contentVsKeywordMatcher": { "name": "مطابق المحتوى مقابل الكلمات المفتاحية", "description": "مواءمة المحتوى مع الكلمات المفتاحية المستهدفة" },
+            "topicCoverageAnalyzer": { "name": "محلل تغطية المواضيع", "description": "ضمان تغطية شاملة للموضوع" },
+            "semanticAnalysisTool": { "name": "أداة التحليل الدلالي", "description": "التحقق من صلة المحتوى" },
+            "contentCompetitorComparison": { "name": "مقارنة محتوى المنافسين", "description": "المقارنة مع المحتوى الأعلى تصنيفًا" },
+            "serpContentAnalyzer": { "name": "محلل محتوى SERP", "description": "تحليل أفضل 10 نتائج للحصول على رؤى" }
+          }
+        }
+      }
+    },
+    "contentStrategyTools": {
+      "title": "أدوات استراتيجية المحتوى",
+      "subcategories": {
+        "competitiveAnalysis": {
+          "title": "التحليل التنافسي",
+          "tools": {
+            "competitorContentAnalyzer": { "name": "محلل محتوى المنافسين", "description": "دراسة استراتيجيات المنافسين" },
+            "contentPerformancePredictor": { "name": "متنبئ أداء المحتوى", "description": "تقدير نجاح المحتوى" },
+            "advancedTrendAnalysis": { "name": "تحليل متقدم للاتجاهات", "description": "تحديد وتحليل وتوقع اتجاهات المحتوى برؤى في الوقت الفعلي." },
+            "marketResearchGenerator": { "name": "مولد أبحاث السوق", "description": "رؤى صناعية للمحتوى" }
+          }
+        },
+        "contentPlanning": {
+          "title": "تخطيط المحتوى",
+          "tools": {
+            "editorialCalendarGenerator": { "name": "مولد التقويم التحريري", "description": "اقتراحات جدولة المحتوى" },
+            "contentSeriesPlanner": { "name": "مخطط سلسلة المحتوى", "description": "استراتيجيات محتوى متعددة الأجزاء" },
+            "repurposingIdeasGenerator": { "name": "مولد أفكار إعادة استخدام المحتوى", "description": "تحويل المحتوى عبر التنسيقات" },
+            "contentUpdateScheduler": { "name": "مجدول تحديث المحتوى", "description": "توصيات صيانة" }
+          }
+        }
+      }
+    },
+    "specializedContentGenerators": {
+      "title": "مولدات المحتوى المتخصصة",
+      "subcategories": {
+        "industrySpecificGenerators": {
+          "title": "مولدات خاصة بالصناعة",
+          "tools": {
+            "ecommerceProductDescriptionGenerator": { "name": "مولد وصف منتجات التجارة الإلكترونية", "description": "أوصاف محسنة للتجارة الإلكترونية" },
+            "servicePageContentGenerator": { "name": "مولد محتوى صفحة الخدمة", "description": "محتوى الأعمال المحلية" },
+            "aboutPageGenerator": { "name": "مولد صفحة \"من نحن\"", "description": "محتوى وصف الشركة" },
+            "landingPageCopyGenerator": { "name": "مولد نص صفحة الهبوط", "description": "محتوى يركز على التحويل" },
+            "emailSubjectLineGenerator": { "name": "مولد سطر موضوع البريد الإلكتروني", "description": "تحسين التسويق عبر البريد الإلكتروني" },
+            "socialMediaCaptionGenerator": { "name": "مولد تعليقات الوسائط الاجتماعية", "description": "محتوى خاص بالمنصة" },
+            "pressReleaseGenerator": { "name": "مولد البيانات الصحفية", "description": "محتوى إعلان الأخبار" }
+          }
+        },
+        "formatSpecificTools": {
+          "title": "أدوات خاصة بالتنسيق",
+          "tools": {
+            "howToGuideGenerator": { "name": "مولد دليل \"كيفية\"", "description": "تعليمات خطوة بخطوة" },
+            "listArticleGenerator": { "name": "مولد مقالات القائمة", "description": "إنشاء محتوى قائمة" },
+            "comparisonArticleGenerator": { "name": "مولد مقالات المقارنة", "description": "محتوى \"أ مقابل ب\"" },
+            "reviewArticleGenerator": { "name": "مولد مقالات المراجعة", "description": "مراجعات المنتجات/الخدمات" },
+            "caseStudyGenerator": { "name": "مولد دراسات الحالة", "description": "محتوى قصص النجاح" },
+            "interviewQuestionsGenerator": { "name": "مولد أسئلة المقابلة", "description": "التحضير لمقابلة الخبراء" }
+          }
+        }
+      }
+    },
+    "technicalContentTools": {
+      "title": "أدوات المحتوى التقنية",
+      "subcategories": {
+        "schemaStructuredData": {
+          "title": "البيانات المنظمة والمخططات",
+          "tools": {
+            "faqSchemaGenerator": { "name": "مولد مخطط الأسئلة الشائعة", "description": "إنشاء JSON-LD للأسئلة الشائعة لتعزيز الظهور في صفحات نتائج البحث." },
+            "howToSchemaGenerator": { "name": "مولد مخطط \"كيفية\"", "description": "إنشاء محتوى تعليمي خطوة بخطوة بتنسيق المخطط للدروس التعليمية." },
+            "reviewSchemaGenerator": { "name": "مولد مخطط المراجعة", "description": "إنشاء ترميز للمراجعات بما في ذلك التقييمات لزيادة نسبة النقر إلى الظهور بالنجوم." },
+            "articleSchemaGenerator": { "name": "مولد مخطط المقالات", "description": "بناء مخطط لمشاركات المدونات والأخبار لتظهر كبطاقات غنية." },
+            "recipeSchemaGenerator": { "name": "مولد مخطط الوصفات", "description": "بيانات منظمة للوصفات بما في ذلك المكونات ووقت الطهي والسعرات الحرارية." },
+            "productSchemaGenerator": { "name": "مولد مخطط المنتجات", "description": "ترميز معلومات المنتج مثل السعر والتوافر لصفحات التجارة الإلكترونية." },
+            "eventSchemaGenerator": { "name": "مولد مخطط الأحداث", "description": "إنشاء بيانات منظمة للحفلات الموسيقية والندوات عبر الإنترنت والفعاليات." },
+            "localBusinessSchemaGenerator": { "name": "مولد مخطط الأعمال المحلية", "description": "إنشاء بيانات منظمة للشركات المحلية، بما في ذلك ساعات العمل والعنوان." },
+            "jobPostingSchemaGenerator": { "name": "مولد مخطط إعلانات الوظائف", "description": "مخطط لقوائم الوظائف ليتم تضمينها في نتائج Google for Jobs." },
+            "courseSchemaGenerator": { "name": "مولد مخطط الدورات التدريبية", "description": "ترميز للمحتوى التعليمي أو الدورات التدريبية عبر الإنترنت." },
+            "videoSchemaGenerator": { "name": "مولد مخطط الفيديو", "description": "إضافة بيانات videoObject بما في ذلك الصورة المصغرة وتاريخ التحميل والمدة." },
+            "personSchemaGenerator": { "name": "مولد مخطط الأشخاص", "description": "بيانات منظمة للمؤلفين والشخصيات العامة لتعزيز إشارات E-E-A-T." }
+          }
+        },
+        "optimizationTools": {
+          "title": "أدوات التحسين",
+          "tools": {
+            "altTextGenerator": { "name": "مولد النص البديل", "description": "تحسين وصف الصورة" },
+            "captionGenerator": { "name": "مولد التسميات التوضيحية", "description": "تسميات توضيحية للصور ومقاطع الفيديو" },
+            "titleTagVariations": { "name": "اختلافات علامات العنوان", "description": "خيارات متعددة للعنوان" },
+            "internalLinkAnchorText": { "name": "نص مرساة الرابط الداخلي", "description": "اقتراحات نص رابط سياقي" }
+          }
+        }
+      }
+    },
+    "creativeAdvancedAiTools": {
+      "title": "أدوات الذكاء الاصطناعي الإبداعية والمتقدمة",
+      "subcategories": {
+        "personalizationEngagement": {
+          "title": "التخصيص والمشاركة",
+          "tools": {
+            "audienceSpecificRewriter": { "name": "مُعيد كتابة خاص بالجمهور", "description": "تكييف المحتوى لجمهور مختلف" },
+            "localizationAssistant": { "name": "مساعد التوطين", "description": "تكييف المحتوى لمناطق مختلفة" },
+            "storyGenerator": { "name": "مولد القصص", "description": "عناصر سردية للمحتوى" }
+          }
+        },
+        "engagementInteractionTools": {
+          "title": "أدوات المشاركة والتفاعل",
+          "tools": {
+            "icebreakerQuestionGenerator": { "name": "مولد أسئلة كسر الجمود", "description": "رائع لبدء المحادثات في المجتمعات أو إعدادات الفريق" },
+            "hashtagSuggestionTool": { "name": "أداة اقتراح الهاشتاجات", "description": "إنشاء هاشتاجات محسنة لوصول أفضل" },
+            "contentHookGenerator": { "name": "مولد خطاف المحتوى", "description": "إنشاء سطور افتتاحية توقف التمرير للمشاركات أو مقاطع الفيديو" },
+            "callToActionPhraseGenerator": { "name": "مولد عبارات الدعوة إلى الإجراء (CTA)", "description": "مطالبات عالية التحويل مثل \"جرب الآن\"، \"أخبرنا أدناه\"، إلخ." },
+            "userPollAnalyzer": { "name": "محلل استطلاعات المستخدمين", "description": "تحليل نتائج الاستطلاع واقتراح الخطوات التالية للمحتوى" },
+            "communityPollScheduler": { "name": "مجدول استطلاعات المجتمع", "description": "تخطيط وجدولة استطلاعات أسبوعية بأسئلة يتم إنشاؤها تلقائيًا" },
+            "engagementCaptionGenerator": { "name": "مولد التسميات التوضيحية للمشاركة", "description": "كتابة تسميات توضيحية تدعو إلى التعليقات والمشاركات" },
+            "storyInteractionIdeasGenerator": { "name": "مولد أفكار تفاعل القصص", "description": "اقتراحات لقصص Instagram / Facebook التفاعلية (استطلاعات، منزلقات، أسئلة وأجوبة)" },
+            "reactionEmojiGenerator": { "name": "مولد رموز تعبيرية للتفاعل", "description": "اقتراح رموز تعبيرية مطابقة للنبرة العاطفية والمشاركة" },
+            "audienceQ&AGenerator": { "name": "مولد أسئلة وأجوبة للجمهور", "description": "إنشاء أسئلة جذابة للجلسات المباشرة أو AMA" }
+          }
+        }
+      }
+    }
+  }
+}

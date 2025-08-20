@@ -1,0 +1,490 @@
+
+{
+  "nav": {
+    "content": "Contenido y On-Page",
+    "keywords": "Palabras Clave y Estrategia",
+    "advanced": "Avanzado y Técnico",
+    "quickstart": "Guía de Usuario"
+  },
+  "header": {
+    "title": "Herramientas SEO con la API de Gemini",
+    "subtitle": "Una lista completa de posibles herramientas de SEO que pueden ser potenciadas por el poder de la API de Gemini, transformando la estrategia, creación y optimización de contenido."
+  },
+  "search": {
+    "placeholder": "Buscar una herramienta...",
+    "noResults": "No se encontraron herramientas para \"{{searchTerm}}\"."
+  },
+  "buttons": {
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "saved": "¡Guardado!"
+  },
+  "comingSoon": "PRONTO",
+  "breadcrumb": {
+    "home": "Inicio"
+  },
+  "lastResults": {
+    "title": "Tus Últimos Títulos Generados",
+    "editAndGenerate": "Editar y Generar Más",
+    "clear": "Limpiar Resultados",
+    "score": "Puntaje"
+  },
+  "settings": {
+    "title": "Configuración de Clave API",
+    "subtitle": "Gestiona de forma segura tu conexión con la API de Gemini.",
+    "leftTitle": "Desbloquea Todo el Poder",
+    "leftDescription": "Tu clave API se almacena de forma segura en el almacenamiento local de tu navegador y nunca se envía a nuestros servidores. Es tu llave privada para conectarte directamente con la IA de Google.",
+    "geminiKeyLabel": "Tu Clave API de Google Gemini",
+    "geminiKeyPlaceholder": "Introduce tu clave API aquí",
+    "keyIsSet": "La clave API está configurada y es válida.",
+    "keyStorageInfo": "Tu clave se almacena solo en tu navegador.",
+    "getKeyLink": "Obtén tu clave API de Google AI Studio",
+    "clearKey": "Limpiar Clave",
+    "showKey": "Mostrar",
+    "hideKey": "Ocultar"
+  },
+  "footer": {
+    "tagline": "Mejora tu SEO Gratis con IA",
+    "tools": {
+      "title": "Herramientas Gratuitas Esenciales",
+      "tool1": "Generador de Títulos SEO",
+      "tool2": "Optimizador de Meta Descripciones",
+      "tool3": "Herramienta de Agrupación de Palabras Clave",
+      "tool4": "Generador de Palabras Clave LSI",
+      "tool5": "Analizador de Encabezados"
+    },
+    "pages": {
+      "title": "Páginas Importantes",
+      "privacy": "Política de Privacidad",
+      "terms": "Términos y Condiciones",
+      "contact": "Contáctanos",
+      "about": "Sobre Nosotros"
+    },
+    "copyright": "Todos los derechos de autor reservados por abuAissa (Herramientas SEO Gratuitas Con Gemini API)"
+  },
+  "userGuide": {
+    "backToTools": "Volver a Todas las Herramientas",
+    "mainTitle": "Desata el Poder de la IA: Tu Guía Definitiva de Herramientas SEO con la API de Gemini",
+    "mainSubtitle": "Descubre cómo aprovechar las capacidades avanzadas de la API de Gemini de Google para revolucionar tu estrategia de contenido, acelerar la creación y dominar los rankings de los motores de búsqueda.",
+    "welcome": "Bienvenido a tu copiloto estratégico de SEO. Este conjunto de aplicaciones aprovecha el poder de los grandes modelos de lenguaje de Gemini de Google para proporcionar un conjunto de herramientas completo para cada etapa de tu ciclo de vida de contenido. Ya seas un profesional experimentado en SEO o estés comenzando, esta guía te mostrará cómo usar estas herramientas para lograr resultados excepcionales. 🚀",
+    "howItWorks": {
+      "title": "Cómo Funciona: Tu Proceso de Colaboración con la IA",
+      "step1": {
+        "title": "Selecciona tu Herramienta",
+        "description": "Navega a la herramienta específica que necesitas desde la página de inicio o el menú principal."
+      },
+      "step2": {
+        "title": "Proporciona tu Entrada",
+        "description": "Cada herramienta cuenta con un formulario con campos diseñados para su función. Rellena los detalles, como palabras clave, público objetivo o tema. <strong>Cuanto más contexto proporciones, más personalizado será el resultado.</strong>"
+      },
+      "step3": {
+        "title": "Inicia la Generación",
+        "description": "Haz clic en el botón \"Generar\". Nuestra aplicación envía tu solicitud, junto con una indicación especializada, a la API de Gemini."
+      },
+      "step4": {
+        "title": "Recibe Resultados Impulsados por IA",
+        "description": "Gemini procesa la solicitud y genera contenido de alta calidad y optimizado, que luego se te muestra para que lo uses."
+      }
+    },
+    "tableHeaders": {
+      "toolName": "Nombre de la Herramienta",
+      "function": "Función"
+    },
+    "category1": {
+      "title": "Dominio del Contenido On-Page y Fundamentos de SEO",
+      "description": "Esta categoría es tu base para el éxito. Estas herramientas perfeccionan los elementos centrales de cualquier página web, asegurando que causes una primera impresión excepcional tanto en los usuarios como en los motores de búsqueda, lo cual es fundamental para mejorar las tasas de clics (CTR) y la participación en la página.",
+      "example": {
+        "title": "Ejemplo en Acción: El Generador de Títulos SEO",
+        "inputLabel": "Entrada:",
+        "input": "Proporciona una <code>Palabra Clave Principal</code> (p. ej., \"sistemas de seguridad para el hogar inteligente\") y un <code>Público Objetivo</code> (p. ej., \"nuevos propietarios de viviendas\").",
+        "analysisLabel": "Análisis de Gemini:",
+        "analysis": "La IA analiza tu entrada y genera múltiples variaciones de títulos que incorporan las mejores prácticas de SEO, como el recuento de caracteres y la ubicación de las palabras clave, junto con disparadores psicológicos para atraer clics.",
+        "outputLabel": "Salida:",
+        "output": "Recibirás una lista de títulos, cada uno con una puntuación de SEO, recuento de caracteres y un análisis de su estrategia."
+      },
+      "otherTools": "Otras Herramientas en esta Categoría:",
+      "tool1": {
+        "function": "Crea descripciones atractivas que actúan como mini-anuncios para tu página en la SERP."
+      },
+      "tool2": {
+        "function": "Crea slugs de URL cortos, ricos en palabras clave y fáciles de usar."
+      },
+      "tool3": {
+        "function": "Produce texto alternativo descriptivo para imágenes, mejorando la accesibilidad y la visibilidad en la búsqueda de imágenes."
+      }
+    },
+    "category2": {
+      "title": "Dominio de la Investigación de Palabras Clave y Estrategia de Contenido",
+      "description": "Encuentra lo que tu audiencia está buscando y comprende el panorama competitivo. Estas herramientas, impulsadas por la vasta base de conocimientos de Gemini, te ayudan a descubrir palabras clave de alto potencial y a construir una estrategia de contenido que se dirija eficazmente a la intención del usuario.",
+      "example": {
+        "title": "Ejemplo en Acción: El Generador de Palabras Clave LSI",
+        "intro": "Para establecer autoridad temática, necesitas usar términos relacionados semánticamente. En lugar de adivinar, usa esta herramienta:",
+        "inputLabel": "Entrada:",
+        "input": "Introduce una <code>Palabra Clave Principal</code>, como \"ayuno intermitente\".",
+        "analysisLabel": "Análisis de Gemini:",
+        "analysis": "La IA aprovecha su vasto gráfico de conocimiento para simular un análisis profundo del tema. Identifica conceptos relacionados, entidades, subtemas y preguntas comunes que definen el tema de manera integral.",
+        "outputLabel": "Salida:",
+        "output": "Obtienes una lista categorizada de palabras y frases de Indexación Semántica Latente (LSI) (p. ej., \"autofagia\", \"método 16/8\", \"beneficios del ayuno\", \"qué rompe el ayuno\") para integrar en tu contenido, señalando su profundidad y relevancia para Google."
+      },
+      "otherTools": "Otras Herramientas en esta Categoría:",
+      "tool1": {
+        "function": "Agrupa una lista de palabras clave en grupos temáticos estrechamente relacionados, perfectos para planificar la arquitectura del sitio web."
+      },
+      "tool2": {
+        "function": "Genera preguntas al estilo \"Otras preguntas de los usuarios\" relacionadas con tu palabra clave."
+      },
+      "tool3": {
+        "function": "Identifica las palabras clave por las que tus competidores se clasifican y tú no."
+      }
+    },
+    "category3": {
+      "title": "Optimización de la Planificación de Contenido y Creación de Alta Velocidad",
+      "description": "Pasa de la idea al borrador final más rápido que nunca. ✍️ Esta categoría cierra la brecha entre la idea y la ejecución, ayudándote a hacer una lluvia de ideas sobre temas, estructurar artículos y generar borradores de alta calidad guiados por las mejores prácticas de SEO.",
+      "example": {
+        "title": "Ejemplo en Acción: El Generador de Esquemas de Blog",
+        "intro": "Un artículo bien estructurado es crucial para la legibilidad y el rastreo de los motores de búsqueda. Esta herramienta construye esa estructura por ti.",
+        "inputLabel": "Entrada:",
+        "input": "Proporciona tu <code>Tema/Título</code> principal (p. ej., \"La Guía Definitiva para la Jardinería en Contenedores para Principiantes\").",
+        "analysisLabel": "Análisis de Gemini:",
+        "analysis": "La IA actúa como un estratega de contenido experto. Diseña un plan jerárquicamente estructurado y amigable con el SEO, que incluye una introducción, encabezados <code>&lt;h2&gt;</code> y <code>&lt;h3&gt;</code> lógicos, puntos clave de discusión, una conclusión y una sección de preguntas frecuentes.",
+        "outputLabel": "Salida:",
+        "output": "Recibes un esquema completo y detallado que sirve como hoja de ruta para cualquier escritor, asegurando que la pieza final sea completa y bien organizada."
+      },
+      "otherTools": "Otras Herramientas en esta Categoría:",
+      "tool1": {
+        "function": "Crea un borrador de artículo completo y bien escrito basado en tu tema y esquema."
+      },
+      "tool2": {
+        "function": "Ayuda a refinar el contenido existente o a elaborar puntos específicos."
+      }
+    },
+    "category4": {
+      "title": "Herramientas Avanzadas y SEO Técnico",
+      "description": "Habla el idioma de los motores de búsqueda. Esta categoría se enfoca en generar datos estructurados (marcado de esquema), que ayudan a los motores de búsqueda a comprender el contexto de tu contenido a un nivel más profundo. Esto puede desbloquear fragmentos enriquecidos llamativos en los resultados de búsqueda, haciendo que tus listados se destaquen.",
+      "example": {
+        "title": "Ejemplo en Acción: El Generador de Esquema de Preguntas Frecuentes",
+        "inputLabel": "Entrada:",
+        "input": "Simplemente escribe o pega tus pares de preguntas y respuestas en la interfaz de la herramienta.",
+        "outputLabel": "Salida Instantánea:",
+        "output": "La herramienta genera automáticamente el código de esquema <code>JSON-LD</code> requerido en el formato correcto, listo para su implementación.",
+        "resultLabel": "Resultado:",
+        "result": "Copia el código generado y agrégalo a la sección <code>&lt;head&gt;</code> de tu página. Esto aumenta tus posibilidades de que tus preguntas frecuentes aparezcan directamente en los resultados de búsqueda, aumentando tu espacio en la SERP."
+      },
+      "otherTools": "Otras Herramientas en esta Categoría:",
+      "tool1": {
+        "function": "Crea datos estructurados para tus publicaciones de blog y artículos."
+      },
+      "tool2": {
+        "function": "Formatea guías paso a paso para obtener resultados enriquecidos en Google."
+      },
+      "tool3": {
+        "function": "Genera marcado para productos de comercio electrónico, permitiendo que el precio y la calificación aparezcan en los resultados de búsqueda."
+      }
+    },
+    "bestPractices": {
+      "title": "Mejores Prácticas para Maximizar tus Resultados",
+      "tip1": {
+        "title": "Proporciona un Contexto Rico",
+        "description": "La calidad de la salida de la IA es directamente proporcional a la calidad de tu entrada. Usa los campos <code>Público Objetivo</code>, <code>Tono de Voz</code> y otros campos opcionales. Cuantos más detalles des, más matizados y efectivos serán los resultados."
+      },
+      "tip2": {
+        "title": "La Supervisión Humana es Esencial",
+        "description": "Trata a la IA como un copiloto poderoso, no como un piloto automático. Siempre revisa, verifica los hechos y refina el contenido generado para que coincida con la voz única de tu marca, agrega tus ideas personales y asegura la precisión completa."
+      },
+      "tip3": {
+        "title": "Define tu Voz",
+        "description": "Antes de generar contenido de formato largo, instruye a la IA sobre el tono deseado. Usa descriptores como \"profesional y autoritario\", \"ingenioso e informal\", \"empático y de apoyo\" o \"técnico y preciso\"."
+      },
+      "tip4": {
+        "title": "Itera y Experimenta",
+        "description": "No temas ejecutar una indicación varias veces con ligeras variaciones. Experimenta con diferentes herramientas y ángulos para la misma tarea. Esto es clave para desbloquear ideas creativas y descubrir nuevas estrategias de contenido."
+      }
+    }
+  },
+  "categories": {
+    "blogSeoTools": {
+      "title": "Herramientas SEO para Blogs",
+      "subcategories": {
+        "titleGenerators": {
+          "title": "Generadores de Títulos y Encabezados",
+          "tools": {
+            "seoTitleGenerator": { "name": "Generador de Títulos SEO", "description": "Genera títulos optimizados con palabras clave objetivo" },
+            "headlineAnalyzer": { "name": "Analizador de Encabezados", "description": "Evalúa encabezados para SEO y potencial de engagement" },
+            "abTitleVariations": { "name": "Variaciones de Títulos A/B", "description": "Genera múltiples opciones de títulos para probar" },
+            "longTailTitleGenerator": { "name": "Generador de Títulos de Cola Larga", "description": "Crea títulos específicos y de baja competencia" },
+            "emotionalTitleGenerator": { "name": "Generador de Títulos Emocionales", "description": "Títulos con disparadores psicológicos" },
+            "listicleTitleGenerator": { "name": "Generador de Títulos de Listas", "description": "Formatos \"Top 10\", \"Los 5 Mejores\", \"Guía Definitiva\"" },
+            "questionBasedTitleGenerator": { "name": "Generador de Títulos Basados en Preguntas", "description": "Títulos de tipo \"Cómo\", \"Qué es\", \"Por qué\"" }
+          }
+        },
+        "metaDescriptionTools": {
+          "title": "Herramientas de Meta Descripción",
+          "tools": {
+            "metaDescriptionGenerator": { "name": "Generador de Meta Descripciones", "description": "Descripciones atractivas con palabras clave" },
+            "metaDescriptionOptimizer": { "name": "Optimizador de Meta Descripciones", "description": "Mejora las descripciones existentes para el CTR" },
+            "ctaMetaDescriptionCreator": { "name": "Creador de Meta Descripciones con CTA", "description": "Descripciones enfocadas en la acción" },
+            "localMetaDescriptionGenerator": { "name": "Generador de Meta Descripciones Locales", "description": "Descripciones basadas en la ubicación" },
+            "ecommerceMetaGenerator": { "name": "Generador de Metas para E-commerce", "description": "Títulos y descripciones enfocados en productos" }
+          }
+        },
+        "urlSlugOptimization": {
+          "title": "Optimización de URL y Slugs",
+          "tools": {
+            "seoSlugGenerator": { "name": "Generador de Slugs SEO", "description": "Slugs de URL limpios y ricos en palabras clave" },
+            "slugVariationsGenerator": { "name": "Generador de Variaciones de Slug", "description": "Múltiples opciones de URL" },
+            "breadcrumbTextGenerator": { "name": "Generador de Texto de Breadcrumb", "description": "Texto amigable para la navegación" }
+          }
+        }
+      }
+    },
+    "socialMediaSeoTools": {
+      "title": "Herramientas SEO para Redes Sociales",
+      "subcategories": {
+        "facebookTools": {
+          "title": "Herramientas de Facebook",
+          "tools": {
+            "facebookPostGenerator": { "name": "Generador de Publicaciones de Facebook", "description": "Crea publicaciones atractivas para tu perfil" },
+            "facebookAdHeadlineOptimizer": { "name": "Optimizador de Títulos para Anuncios de Facebook", "description": "Optimiza los títulos para campañas publicitarias" },
+            "facebookPageBioGenerator": { "name": "Generador de Biografías para Páginas de Facebook", "description": "Crea una biografía atractiva para tu página" }
+          }
+        },
+        "instagramTools": {
+          "title": "Herramientas de Instagram",
+          "tools": {
+            "instagramCaptionSeoOptimizer": { "name": "Optimizador SEO de Descripciones de Instagram", "description": "Escribe descripciones atractivas y ricas en palabras clave" },
+            "instagramReelsTitleHashtagGenerator": { "name": "Generador de Títulos y Hashtags para Reels de Instagram", "description": "Optimiza tus Reels para ser descubierto" },
+            "instagramBioSeoAssistant": { "name": "Asistente SEO de Biografías de Instagram", "description": "Crea una biografía atractiva y fácil de encontrar" }
+          }
+        },
+        "youtubeTools": {
+          "title": "Herramientas de YouTube",
+          "tools": {
+            "youtubeVideoDescriptionGenerator": { "name": "Generador de Descripciones de Video de YouTube", "description": "Genera descripciones de video amigables con el SEO" },
+            "youtubeChannelNameIdeas": { "name": "Ideas de Nombres para Canales de YouTube", "description": "Genera nombres pegadizos para canales" },
+            "youtubeVideoTitleOptimizer": { "name": "Optimizador de Títulos de Video de YouTube", "description": "Optimiza los títulos de video para clics y vistas" },
+            "youtubeShortsHashtagGenerator": { "name": "Generador de Hashtags para YouTube Shorts", "description": "Encuentra hashtags de tendencia para Shorts" }
+          }
+        },
+        "otherPlatforms": {
+          "title": "Otras Plataformas",
+          "tools": {
+            "twitterXHeadlineGenerator": { "name": "Generador de Títulos para Twitter/X", "description": "Crea ganchos virales para hilos y publicaciones" },
+            "linkedinPostSeoTool": { "name": "Herramienta SEO para Publicaciones de LinkedIn", "description": "Optimiza publicaciones para un alcance profesional" },
+            "pinterestPinDescriptionGenerator": { "name": "Generador de Descripciones para Pines de Pinterest", "description": "Escribe descripciones de pines ricas en palabras clave" },
+            "quoraAnswerSeoOptimizer": { "name": "Optimizador SEO de Respuestas de Quora", "description": "Estructura respuestas para mayor visibilidad" },
+            "redditPostTitleFlairGenerator": { "name": "Generador de Títulos y Flair para Publicaciones de Reddit", "description": "Crea títulos para subreddits específicos" },
+            "tumblrPostTagGenerator": { "name": "Generador de Etiquetas para Publicaciones de Tumblr", "description": "Genera etiquetas relevantes para tus publicaciones" }
+          }
+        },
+        "universalTools": {
+          "title": "Herramientas Universales",
+          "tools": {
+            "postPreviewSnippetGenerator": { "name": "Generador de Vistas Previas de Publicaciones", "description": "Optimiza las vistas previas de tus enlaces en redes sociales" }
+          }
+        }
+      }
+    },
+    "keywordResearchAnalysis": {
+      "title": "Investigación y Análisis de Palabras Clave",
+      "subcategories": {
+        "keywordGeneration": {
+          "title": "Generación de Palabras Clave",
+          "tools": {
+            "lsiKeywordsGenerator": { "name": "Generador de Palabras Clave LSI", "description": "Palabras clave semánticamente relacionadas" },
+            "longTailKeywordExpander": { "name": "Expansor de Palabras Clave de Cola Larga", "description": "Amplía palabras clave semilla en frases" },
+            "questionKeywordsGenerator": { "name": "Generador de Palabras Clave de Pregunta", "description": "Palabras clave al estilo \"Otras preguntas de los usuarios\"" },
+            "localKeywordsGenerator": { "name": "Generador de Palabras Clave Locales", "description": "Combinaciones de ubicación + servicio" },
+            "competitorKeywordsAnalyzer": { "name": "Analizador de Palabras Clave de la Competencia", "description": "Extrae palabras clave del contenido de la competencia" },
+            "keywordClusteringTool": { "name": "Herramienta de Agrupación de Palabras Clave", "description": "Agrupa palabras clave relacionadas por intención" },
+            "seasonalKeywordsGenerator": { "name": "Generador de Palabras Clave Estacionales", "description": "Sugerencias de palabras clave sensibles al tiempo" }
+          }
+        },
+        "keywordAnalysis": {
+          "title": "Análisis de Palabras Clave",
+          "tools": {
+            "keywordDifficultyEstimator": { "name": "Estimador de Dificultad de Palabras Clave", "description": "Analiza la competencia basada en el contenido" },
+            "searchIntentAnalyzer": { "name": "Analizador de Intención de Búsqueda", "description": "Clasifica las palabras clave por intención del usuario" },
+            "commercialIntentDetector": { "name": "Detector de Intención Comercial", "description": "Identifica palabras clave con intención de compra" },
+            "keywordOpportunityFinder": { "name": "Buscador de Oportunidades de Palabras Clave", "description": "Descubre brechas en la estrategia de contenido" }
+          }
+        }
+      }
+    },
+    "contentPlanningCreation": {
+      "title": "Planificación y Creación de Contenido",
+      "subcategories": {
+        "contentIdeasPlanning": {
+          "title": "Ideas y Planificación de Contenido",
+          "tools": {
+            "articleIdeasGenerator": { "name": "Generador de Ideas para Artículos", "description": "Sugerencias de temas a partir de palabras clave" },
+            "contentGapAnalyzer": { "name": "Analizador de Brechas de Contenido", "description": "Encuentra temas que faltan en tu nicho" },
+            "trendingTopicsGenerator": { "name": "Generador de Temas de Tendencia", "description": "Temas populares actuales" },
+            "faqGenerator": { "name": "Generador de Preguntas Frecuentes (FAQ)", "description": "Preguntas comunes para cualquier tema" },
+            "contentBriefCreator": { "name": "Creador de Resúmenes de Contenido", "description": "Instrucciones de escritura detalladas" },
+            "topicClusterPlanner": { "name": "Planificador de Grupos de Temas", "description": "Estrategias de contenido pilar" },
+            "contentAngleGenerator": { "name": "Generador de Ángulos de Contenido", "description": "Perspectivas únicas sobre los temas" }
+          }
+        },
+        "contentStructure": {
+          "title": "Estructura del Contenido",
+          "tools": {
+            "blogOutlineGenerator": { "name": "Generador de Esquemas para Blogs", "description": "Estructuras detalladas para artículos" },
+            "headingGenerator": { "name": "Generador de Encabezados", "description": "Sugerencias de H2, H3 para los temas" },
+            "tableOfContentsCreator": { "name": "Creador de Índices", "description": "Navegación de contenido estructurada" },
+            "introductionGenerator": { "name": "Generador de Introducciones", "description": "Inicios de artículo atractivos" },
+            "conclusionGenerator": { "name": "Generador de Conclusiones", "description": "Finales de artículo potentes" },
+            "subheadingOptimizer": { "name": "Optimizador de Subtítulos", "description": "Mejora los encabezados existentes" }
+          }
+        },
+        "contentWritingEnhancement": {
+          "title": "Escritura y Mejora de Contenido",
+          "tools": {
+            "seoArticleWriter": { "name": "Escritor de Artículos SEO", "description": "Generación completa de artículos" },
+            "contentExpander": { "name": "Expansor de Contenido", "description": "Amplía el contenido existente" },
+            "contentParaphraser": { "name": "Parafraseador de Contenido", "description": "Reescribe contenido para que sea único" },
+            "paragraphGenerator": { "name": "Generador de Párrafos", "description": "Párrafos específicos sobre un tema" },
+            "bulletPointGenerator": { "name": "Generador de Viñetas", "description": "Convierte texto en listas" },
+            "contentSummarizer": { "name": "Resumidor de Contenido", "description": "Crea resúmenes de contenido largo" },
+            "contentToneAdjuster": { "name": "Ajustador de Tono de Contenido", "description": "Adapta la voz y el estilo de la marca" }
+          }
+        }
+      }
+    },
+    "contentOptimizationTools": {
+      "title": "Herramientas de Optimización de Contenido",
+      "subcategories": {
+        "textAnalysisImprovement": {
+          "title": "Análisis y Mejora de Texto",
+          "tools": {
+            "readabilityOptimizer": { "name": "Optimizador de Legibilidad", "description": "Simplifica el contenido complejo" },
+            "keywordDensityOptimizer": { "name": "Optimizador de Densidad de Palabras Clave", "description": "Equilibra el uso de palabras clave" },
+            "contentQualityScorer": { "name": "Calificador de Calidad de Contenido", "description": "Califica el contenido según E-A-T" },
+            "duplicateContentDetector": { "name": "Detector de Contenido Duplicado", "description": "Identifica secciones de contenido similares" },
+            "contentFreshnessAnalyzer": { "name": "Analizador de Frescura de Contenido", "description": "Sugiere actualizaciones de contenido" },
+            "eatContentEnhancer": { "name": "Mejorador de Contenido E-A-T", "description": "Mejora la experiencia, autoridad y confianza" }
+          }
+        },
+        "seoContentAnalysis": {
+          "title": "Análisis de Contenido SEO",
+          "tools": {
+            "contentVsKeywordMatcher": { "name": "Comparador de Contenido vs Palabras Clave", "description": "Alinea el contenido con las palabras clave objetivo" },
+            "topicCoverageAnalyzer": { "name": "Analizador de Cobertura de Temas", "description": "Asegura una cobertura completa del tema" },
+            "semanticAnalysisTool": { "name": "Herramienta de Análisis Semántico", "description": "Verifica la relevancia del contenido" },
+            "contentCompetitorComparison": { "name": "Comparación de Contenido de la Competencia", "description": "Compara con el contenido de mejor ranking" },
+            "serpContentAnalyzer": { "name": "Analizador de Contenido de SERP", "description": "Analiza los 10 mejores resultados para obtener insights" }
+          }
+        }
+      }
+    },
+    "contentStrategyTools": {
+      "title": "Herramientas de Estrategia de Contenido",
+      "subcategories": {
+        "competitiveAnalysis": {
+          "title": "Análisis Competitivo",
+          "tools": {
+            "competitorContentAnalyzer": { "name": "Analizador de Contenido de la Competencia", "description": "Estudia las estrategias de la competencia" },
+            "contentPerformancePredictor": { "name": "Predictor de Rendimiento de Contenido", "description": "Estima el éxito del contenido" },
+            "advancedTrendAnalysis": { "name": "Análisis Avanzado de Tendencias", "description": "Identifica, analiza y predice tendencias de contenido con insights en tiempo real." },
+            "marketResearchGenerator": { "name": "Generador de Investigación de Mercado", "description": "Insights de la industria para el contenido" }
+          }
+        },
+        "contentPlanning": {
+          "title": "Planificación de Contenido",
+          "tools": {
+            "editorialCalendarGenerator": { "name": "Generador de Calendario Editorial", "description": "Sugerencias para la programación de contenido" },
+            "contentSeriesPlanner": { "name": "Planificador de Series de Contenido", "description": "Estrategias de contenido de varias partes" },
+            "repurposingIdeasGenerator": { "name": "Generador de Ideas para Reutilizar Contenido", "description": "Transforma contenido en diferentes formatos" },
+            "contentUpdateScheduler": { "name": "Programador de Actualización de Contenido", "description": "Recomendaciones de mantenimiento" }
+          }
+        }
+      }
+    },
+    "specializedContentGenerators": {
+      "title": "Generadores de Contenido Especializado",
+      "subcategories": {
+        "industrySpecificGenerators": {
+          "title": "Generadores Específicos de la Industria",
+          "tools": {
+            "ecommerceProductDescriptionGenerator": { "name": "Generador de Descripciones de Productos de E-commerce", "description": "Descripciones optimizadas para e-commerce" },
+            "servicePageContentGenerator": { "name": "Generador de Contenido para Páginas de Servicios", "description": "Contenido para negocios locales" },
+            "aboutPageGenerator": { "name": "Generador de Páginas 'Acerca de'", "description": "Contenido para la descripción de la empresa" },
+            "landingPageCopyGenerator": { "name": "Generador de Textos para Landing Pages", "description": "Contenido enfocado en la conversión" },
+            "emailSubjectLineGenerator": { "name": "Generador de Asuntos de Correo Electrónico", "description": "Optimización para marketing por correo electrónico" },
+            "socialMediaCaptionGenerator": { "name": "Generador de Descripciones para Redes Sociales", "description": "Contenido específico para cada plataforma" },
+            "pressReleaseGenerator": { "name": "Generador de Comunicados de Prensa", "description": "Contenido para anuncios de noticias" }
+          }
+        },
+        "formatSpecificTools": {
+          "title": "Herramientas Específicas de Formato",
+          "tools": {
+            "howToGuideGenerator": { "name": "Generador de Guías 'Cómo Hacer'", "description": "Instrucciones paso a paso" },
+            "listArticleGenerator": { "name": "Generador de Artículos de Listas", "description": "Creación de contenido de listas" },
+            "comparisonArticleGenerator": { "name": "Generador de Artículos de Comparación", "description": "Contenido \"A vs B\"" },
+            "reviewArticleGenerator": { "name": "Generador de Artículos de Reseña", "description": "Reseñas de productos/servicios" },
+            "caseStudyGenerator": { "name": "Generador de Casos de Estudio", "description": "Contenido de historias de éxito" },
+            "interviewQuestionsGenerator": { "name": "Generador de Preguntas para Entrevistas", "description": "Preparación para entrevistas con expertos" }
+          }
+        }
+      }
+    },
+    "technicalContentTools": {
+      "title": "Herramientas de Contenido Técnico",
+      "subcategories": {
+        "schemaStructuredData": {
+          "title": "Schema y Datos Estructurados",
+          "tools": {
+            "faqSchemaGenerator": { "name": "Generador de Schema de FAQ", "description": "Genera JSON-LD para preguntas frecuentes para mejorar la visibilidad en SERP." },
+            "howToSchemaGenerator": { "name": "Generador de Schema de 'Cómo Hacer'", "description": "Crea contenido instructivo paso a paso en formato schema para tutoriales." },
+            "reviewSchemaGenerator": { "name": "Generador de Schema de Reseña", "description": "Genera marcado para reseñas incluyendo calificaciones para aumentar el CTR con estrellas." },
+            "articleSchemaGenerator": { "name": "Generador de Schema de Artículo", "description": "Construye schema para publicaciones de blog y noticias para aparecer como tarjetas enriquecidas." },
+            "recipeSchemaGenerator": { "name": "Generador de Schema de Receta", "description": "Datos estructurados para recetas incluyendo ingredientes, tiempo de cocción y calorías." },
+            "productSchemaGenerator": { "name": "Generador de Schema de Producto", "description": "Marca la información del producto como precio y disponibilidad para páginas de e-commerce." },
+            "eventSchemaGenerator": { "name": "Generador de Schema de Evento", "description": "Crea datos estructurados para conciertos, seminarios web y eventos en línea." },
+            "localBusinessSchemaGenerator": { "name": "Generador de Schema de Negocio Local", "description": "Genera datos estructurados para negocios locales, incluyendo horarios y dirección." },
+            "jobPostingSchemaGenerator": { "name": "Generador de Schema de Oferta de Empleo", "description": "Schema para listados de trabajo para ser incluidos en los resultados de Google for Jobs." },
+            "courseSchemaGenerator": { "name": "Generador de Schema de Curso", "description": "Marcado para contenido educativo o cursos de formación en línea." },
+            "videoSchemaGenerator": { "name": "Generador de Schema de Video", "description": "Añade datos de videoObject incluyendo miniatura, fecha de subida y duración." },
+            "personSchemaGenerator": { "name": "Generador de Schema de Persona", "description": "Datos estructurados para autores y figuras públicas para mejorar las señales E-E-A-T." }
+          }
+        },
+        "optimizationTools": {
+          "title": "Herramientas de Optimización",
+          "tools": {
+            "altTextGenerator": { "name": "Generador de Texto Alternativo", "description": "Optimización de la descripción de la imagen" },
+            "captionGenerator": { "name": "Generador de Leyendas", "description": "Leyendas para imágenes y videos" },
+            "titleTagVariations": { "name": "Variaciones de Etiquetas de Título", "description": "Múltiples opciones de título" },
+            "internalLinkAnchorText": { "name": "Texto de Anclaje de Enlace Interno", "description": "Sugerencias de texto de enlace contextual" }
+          }
+        }
+      }
+    },
+    "creativeAdvancedAiTools": {
+      "title": "Herramientas de IA Creativas y Avanzadas",
+      "subcategories": {
+        "personalizationEngagement": {
+          "title": "Personalización y Engagement",
+          "tools": {
+            "audienceSpecificRewriter": { "name": "Reescritor Específico para Audiencia", "description": "Adapta el contenido para diferentes audiencias" },
+            "localizationAssistant": { "name": "Asistente de Localización", "description": "Adapta el contenido para diferentes regiones" },
+            "storyGenerator": { "name": "Generador de Historias", "description": "Elementos narrativos para el contenido" }
+          }
+        },
+        "engagementInteractionTools": {
+          "title": "Herramientas de Engagement e Interacción",
+          "tools": {
+            "icebreakerQuestionGenerator": { "name": "Generador de Preguntas para Romper el Hielo", "description": "Ideal para iniciar conversaciones en comunidades o equipos" },
+            "hashtagSuggestionTool": { "name": "Herramienta de Sugerencia de Hashtags", "description": "Genera hashtags optimizados para un mejor alcance" },
+            "contentHookGenerator": { "name": "Generador de Ganchos de Contenido", "description": "Crea frases iniciales que detienen el scroll para publicaciones o videos" },
+            "callToActionPhraseGenerator": { "name": "Generador de Frases de Llamada a la Acción (CTA)", "description": "Frases de alta conversión como “Prueba ahora”, “Cuéntanos abajo”, etc." },
+            "userPollAnalyzer": { "name": "Analizador de Encuestas de Usuarios", "description": "Analiza los resultados de las encuestas y sugiere los siguientes pasos de contenido" },
+            "communityPollScheduler": { "name": "Programador de Encuestas para la Comunidad", "description": "Planifica y programa encuestas semanales con preguntas generadas automáticamente" },
+            "engagementCaptionGenerator": { "name": "Generador de Descripciones para Engagement", "description": "Escribe descripciones que inviten a comentar y compartir" },
+            "storyInteractionIdeasGenerator": { "name": "Generador de Ideas para Interacción en Historias", "description": "Sugerencias para historias interactivas de Instagram/Facebook (encuestas, sliders, preguntas y respuestas)" },
+            "reactionEmojiGenerator": { "name": "Generador de Emojis de Reacción", "description": "Sugiere emojis que coincidan con el tono emocional y el engagement" },
+            "audienceQ&AGenerator": { "name": "Generador de Preguntas y Respuestas para la Audiencia", "description": "Crea preguntas atractivas para sesiones en vivo o de AMA" }
+          }
+        }
+      }
+    }
+  }
+}

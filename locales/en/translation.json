@@ -1,0 +1,490 @@
+
+{
+  "nav": {
+    "content": "Content & On-Page",
+    "keywords": "Keywords & Strategy",
+    "advanced": "Advanced & Technical",
+    "quickstart": "User Guide"
+  },
+  "header": {
+    "title": "SEO Tools Using Gemini API",
+    "subtitle": "A complete list of potential SEO tools that can be supercharged by the power of the Gemini API, transforming content strategy, creation, and optimization."
+  },
+  "search": {
+    "placeholder": "Search for a tool...",
+    "noResults": "No tools found for \"{{searchTerm}}\"."
+  },
+  "buttons": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "saved": "Saved!"
+  },
+  "comingSoon": "SOON",
+  "breadcrumb": {
+    "home": "Home"
+  },
+  "lastResults": {
+    "title": "Your Last Generated Titles",
+    "editAndGenerate": "Edit & Generate More",
+    "clear": "Clear Results",
+    "score": "Score"
+  },
+  "settings": {
+    "title": "API Key Settings",
+    "subtitle": "Manage your connection to the Gemini API.",
+    "leftTitle": "Unlock the Full Power",
+    "leftDescription": "Your API key is stored securely in your browser's local storage and is never sent to our servers. It's your private key to connect directly to Google's AI.",
+    "geminiKeyLabel": "Your Google Gemini API Key",
+    "geminiKeyPlaceholder": "Enter your API key here",
+    "keyIsSet": "API Key is set and valid.",
+    "keyStorageInfo": "Your key is stored only in your browser.",
+    "getKeyLink": "Get your API key from Google AI Studio",
+    "clearKey": "Clear Key",
+    "showKey": "Show",
+    "hideKey": "Hide"
+  },
+  "footer": {
+    "tagline": "Boost Your SEO for Free with AI",
+    "tools": {
+      "title": "Essential Free Tools",
+      "tool1": "SEO Title Generator",
+      "tool2": "Meta Description Optimizer",
+      "tool3": "Keyword Clustering Tool",
+      "tool4": "LSI Keywords Generator",
+      "tool5": "Headline Analyzer"
+    },
+    "pages": {
+      "title": "Important Pages",
+      "privacy": "Privacy Policy",
+      "terms": "Terms and Conditions",
+      "contact": "Contact Us",
+      "about": "About Us"
+    },
+    "copyright": "All copyright reserved by abuAissa (Free SEO Tools With Gemini API)"
+  },
+  "userGuide": {
+    "backToTools": "Back to All Tools",
+    "mainTitle": "Unleash the Power of AI: Your Ultimate Guide to SEO Tools with the Gemini API",
+    "mainSubtitle": "Discover how to harness the advanced capabilities of Google's Gemini API to revolutionize your content strategy, accelerate creation, and dominate search engine rankings.",
+    "welcome": "Welcome to your strategic SEO co-pilot. This suite of applications leverages the power of Google's Gemini large language models to provide a comprehensive toolkit for every stage of your content lifecycle. Whether you're a seasoned SEO professional or just starting, this guide will walk you through how to use these tools to achieve exceptional results. 🚀",
+    "howItWorks": {
+      "title": "How It Works: Your AI Collaboration Process",
+      "step1": {
+        "title": "Select Your Tool",
+        "description": "Navigate to the specific tool you need from the homepage or the main menu."
+      },
+      "step2": {
+        "title": "Provide Your Input",
+        "description": "Each tool features a form with fields designed for its function. Fill in the details, such as keywords, target audience, or topic. <strong>The more context you provide, the more tailored the output will be.</strong>"
+      },
+      "step3": {
+        "title": "Initiate Generation",
+        "description": "Click the \"Generate\" button. Our application sends your request, along with a specialized prompt, to the Gemini API."
+      },
+      "step4": {
+        "title": "Receive AI-Powered Results",
+        "description": "Gemini processes the request and generates high-quality, optimized content, which is then displayed for you to use."
+      }
+    },
+    "tableHeaders": {
+      "toolName": "Tool Name",
+      "function": "Function"
+    },
+    "category1": {
+      "title": "Mastering On-Page Content & SEO Fundamentals",
+      "description": "This category is your foundation for success. These tools perfect the core elements of any webpage, ensuring you make an outstanding first impression on both users and search engines, which is critical for improving click-through rates (CTR) and on-page engagement.",
+      "example": {
+        "title": "Example in Action: The SEO Title Generator",
+        "inputLabel": "Input:",
+        "input": "Provide a <code>Primary Keyword</code> (e.g., \"smart home security systems\") and a <code>Target Audience</code> (e.g., \"new homeowners\").",
+        "analysisLabel": "Gemini's Analysis:",
+        "analysis": "The AI analyzes your input and generates multiple title variations that incorporate SEO best practices, like character count and keyword placement, along with psychological triggers to entice clicks.",
+        "outputLabel": "Output:",
+        "output": "You'll receive a list of titles, each with an SEO score, character count, and an analysis of its strategy."
+      },
+      "otherTools": "Other Tools in this Category:",
+      "tool1": {
+        "function": "Crafts compelling descriptions that act as mini-advertisements for your page on the SERP."
+      },
+      "tool2": {
+        "function": "Creates short, keyword-rich, and user-friendly URL slugs."
+      },
+      "tool3": {
+        "function": "Produces descriptive alt text for images, improving accessibility and image search visibility."
+      }
+    },
+    "category2": {
+      "title": "Dominating Keyword Research & Content Strategy",
+      "description": "Find what your audience is searching for and understand the competitive landscape. These tools, powered by Gemini's vast knowledge base, help you uncover high-potential keywords and build a content strategy that targets user intent effectively.",
+      "example": {
+        "title": "Example in Action: The LSI Keywords Generator",
+        "intro": "To establish topical authority, you need to use semantically related terms. Instead of just guessing, use this tool:",
+        "inputLabel": "Input:",
+        "input": "Enter a <code>Primary Keyword</code>, such as \"intermittent fasting\".",
+        "analysisLabel": "Gemini's Analysis:",
+        "analysis": "The AI taps into its vast knowledge graph to simulate a deep analysis of the topic. It identifies related concepts, entities, sub-topics, and common questions that define the subject matter comprehensively.",
+        "outputLabel": "Output:",
+        "output": "You get a categorized list of Latent Semantic Indexing (LSI) keywords and phrases (e.g., \"autophagy,\" \"16/8 method,\" \"fasting benefits,\" \"what breaks a fast\") to weave into your content, signaling its depth and relevance to Google."
+      },
+      "otherTools": "Other Tools in this Category:",
+      "tool1": {
+        "function": "Groups a list of keywords into tightly themed clusters, perfect for planning website architecture."
+      },
+      "tool2": {
+        "function": "Generates \"People Also Ask\" style questions related to your keyword."
+      },
+      "tool3": {
+        "function": "Identifies keywords your competitors rank for that you don't."
+      }
+    },
+    "category3": {
+      "title": "Streamlining Content Planning & High-Velocity Creation",
+      "description": "Move from idea to finished draft faster than ever. ✍️ This category bridges the gap between idea and execution, helping you brainstorm topics, structure articles, and generate high-quality drafts guided by SEO best practices.",
+      "example": {
+        "title": "Example in Action: The Blog Outline Generator",
+        "intro": "A well-structured article is crucial for readability and search engine crawling. This tool builds that structure for you.",
+        "inputLabel": "Input:",
+        "input": "Provide your main <code>Topic/Title</code> (e.g., \"The Ultimate Guide to Container Gardening for Beginners\").",
+        "analysisLabel": "Gemini's Analysis:",
+        "analysis": "The AI acts as an expert content strategist. It designs a hierarchically structured, SEO-friendly blueprint, including an introduction, logical <code>&lt;h2&gt;</code> and <code>&lt;h3&gt;</code> headings, key talking points, a conclusion, and an FAQ section.",
+        "outputLabel": "Output:",
+        "output": "You receive a complete and detailed outline that serves as a roadmap for any writer, ensuring the final piece is comprehensive and well-organized."
+      },
+      "otherTools": "Other Tools in this Category:",
+      "tool1": {
+        "function": "Creates a complete, well-written article draft based on your topic and outline."
+      },
+      "tool2": {
+        "function": "Helps refine existing content or elaborate on specific points."
+      }
+    },
+    "category4": {
+      "title": "Advanced Tools & Technical SEO",
+      "description": "Speak the language of search engines. This category focuses on generating structured data (schema markup), which helps search engines understand the context of your content on a deeper level. This can unlock eye-catching rich snippets in search results, making your listings stand out.",
+      "example": {
+        "title": "Example in Action: The FAQ Schema Generator",
+        "inputLabel": "Input:",
+        "input": "Simply type or paste your pairs of questions and answers into the tool's interface.",
+        "outputLabel": "Instant Output:",
+        "output": "The tool automatically generates the required <code>JSON-LD</code> schema code in the correct format, ready for implementation.",
+        "resultLabel": "Result:",
+        "result": "Copy the generated code and add it to your page's <code>&lt;head&gt;</code> section. This increases your chances of having your FAQs appear directly in the search results, increasing your SERP real estate."
+      },
+      "otherTools": "Other Tools in this Category:",
+      "tool1": {
+        "function": "Creates structured data for your blog posts and articles."
+      },
+      "tool2": {
+        "function": "Formats step-by-step guides for rich results on Google."
+      },
+      "tool3": {
+        "function": "Generates markup for e-commerce products, enabling price and rating in search results."
+      }
+    },
+    "bestPractices": {
+      "title": "Best Practices for Maximizing Your Results",
+      "tip1": {
+        "title": "Provide Rich Context",
+        "description": "The quality of the AI's output is directly proportional to the quality of your input. Use the <code>Target Audience</code>, <code>Tone of Voice</code>, and other optional fields. The more detail you give, the more nuanced and effective the results will be."
+      },
+      "tip2": {
+        "title": "Human Oversight is Essential",
+        "description": "Treat the AI as a powerful co-pilot, not an autopilot. Always review, fact-check, and refine the generated content to match your unique brand voice, add personal insights, and ensure complete accuracy."
+      },
+      "tip3": {
+        "title": "Define Your Voice",
+        "description": "Before generating long-form content, instruct the AI on your desired tone. Use descriptors like \"professional and authoritative,\" \"witty and informal,\" \"empathetic and supportive,\" or \"technical and precise.\""
+      },
+      "tip4": {
+        "title": "Iterate and Experiment",
+        "description": "Don't be afraid to run a prompt multiple times with slight variations. Experiment with different tools and angles for the same task. This is key to unlocking creative ideas and discovering new content strategies."
+      }
+    }
+  },
+  "categories": {
+    "blogSeoTools": {
+      "title": "Blog SEO tools",
+      "subcategories": {
+        "titleGenerators": {
+          "title": "Title & Headline Generators",
+          "tools": {
+            "seoTitleGenerator": { "name": "SEO Title Generator", "description": "Generate optimized titles with target keywords" },
+            "headlineAnalyzer": { "name": "Headline Analyzer", "description": "Score headlines for SEO and engagement potential" },
+            "abTitleVariations": { "name": "A/B Title Variations", "description": "Generate multiple title options to test" },
+            "longTailTitleGenerator": { "name": "Long-tail Title Generator", "description": "Create specific, low-competition titles" },
+            "emotionalTitleGenerator": { "name": "Emotional Title Generator", "description": "Titles with psychological triggers" },
+            "listicleTitleGenerator": { "name": "Listicle Title Generator", "description": "\"Top 10\", \"Best 5\", \"Ultimate Guide\" formats" },
+            "questionBasedTitleGenerator": { "name": "Question-based Title Generator", "description": "\"How to\", \"What is\", \"Why does\" titles" }
+          }
+        },
+        "metaDescriptionTools": {
+          "title": "Meta Description Tools",
+          "tools": {
+            "metaDescriptionGenerator": { "name": "Meta Description Generator", "description": "Compelling descriptions with keywords" },
+            "metaDescriptionOptimizer": { "name": "Meta Description Optimizer", "description": "Improve existing descriptions for CTR" },
+            "ctaMetaDescriptionCreator": { "name": "CTA Meta Description Creator", "description": "Action-focused descriptions" },
+            "localMetaDescriptionGenerator": { "name": "Local Meta Description Generator", "description": "Location-based descriptions" },
+            "ecommerceMetaGenerator": { "name": "E-commerce Meta Generator", "description": "Product-focused titles & descriptions" }
+          }
+        },
+        "urlSlugOptimization": {
+          "title": "URL & Slug Optimization",
+          "tools": {
+            "seoSlugGenerator": { "name": "SEO Slug Generator", "description": "Clean, keyword-rich URL slugs" },
+            "slugVariationsGenerator": { "name": "Slug Variations Generator", "description": "Multiple URL options" },
+            "breadcrumbTextGenerator": { "name": "Breadcrumb Text Generator", "description": "Navigation-friendly text" }
+          }
+        }
+      }
+    },
+    "socialMediaSeoTools": {
+      "title": "Social Media Posts SEO Tools",
+      "subcategories": {
+        "facebookTools": {
+          "title": "Facebook Tools",
+          "tools": {
+            "facebookPostGenerator": { "name": "Facebook Post Generator", "description": "Create engaging posts for your timeline" },
+            "facebookAdHeadlineOptimizer": { "name": "Facebook Ad Headline Optimizer", "description": "Optimize headlines for ad campaigns" },
+            "facebookPageBioGenerator": { "name": "Facebook Page Bio Generator", "description": "Craft a compelling bio for your page" }
+          }
+        },
+        "instagramTools": {
+          "title": "Instagram Tools",
+          "tools": {
+            "instagramCaptionSeoOptimizer": { "name": "Instagram Caption SEO Optimizer", "description": "Write keyword-rich, engaging captions" },
+            "instagramReelsTitleHashtagGenerator": { "name": "Instagram Reels Title & Hashtag Generator", "description": "Optimize your Reels for discovery" },
+            "instagramBioSeoAssistant": { "name": "Instagram Bio SEO Assistant", "description": "Create a searchable and attractive bio" }
+          }
+        },
+        "youtubeTools": {
+          "title": "YouTube Tools",
+          "tools": {
+            "youtubeVideoDescriptionGenerator": { "name": "YouTube Video Description Generator", "description": "Generate SEO-friendly video descriptions" },
+            "youtubeChannelNameIdeas": { "name": "YouTube Channel Name Ideas", "description": "Brainstorm catchy channel names" },
+            "youtubeVideoTitleOptimizer": { "name": "YouTube Video Title Optimizer", "description": "Optimize video titles for clicks and views" },
+            "youtubeShortsHashtagGenerator": { "name": "YouTube Shorts Hashtag Generator", "description": "Find trending hashtags for Shorts" }
+          }
+        },
+        "otherPlatforms": {
+          "title": "Other Platforms",
+          "tools": {
+            "twitterXHeadlineGenerator": { "name": "Twitter/X Headline Generator", "description": "Craft viral hooks for threads and posts" },
+            "linkedinPostSeoTool": { "name": "LinkedIn Post SEO Tool", "description": "Optimize posts for professional reach" },
+            "pinterestPinDescriptionGenerator": { "name": "Pinterest Pin Description Generator", "description": "Write keyword-rich pin descriptions" },
+            "quoraAnswerSeoOptimizer": { "name": "Quora Answer SEO Optimizer", "description": "Structure answers for visibility" },
+            "redditPostTitleFlairGenerator": { "name": "Reddit Post Title & Flair Generator", "description": "Craft titles for specific subreddits" },
+            "tumblrPostTagGenerator": { "name": "Tumblr Post Tag Generator", "description": "Generate relevant tags for your posts" }
+          }
+        },
+        "universalTools": {
+          "title": "Universal Tools",
+          "tools": {
+            "postPreviewSnippetGenerator": { "name": "Post Preview Snippet Generator", "description": "Optimize your social media link previews" }
+          }
+        }
+      }
+    },
+    "keywordResearchAnalysis": {
+      "title": "Keyword Research & Analysis",
+      "subcategories": {
+        "keywordGeneration": {
+          "title": "Keyword Generation",
+          "tools": {
+            "lsiKeywordsGenerator": { "name": "LSI Keywords Generator", "description": "Semantically related keywords" },
+            "longTailKeywordExpander": { "name": "Long-tail Keyword Expander", "description": "Extend seed keywords into phrases" },
+            "questionKeywordsGenerator": { "name": "Question Keywords Generator", "description": "\"People also ask\" style keywords" },
+            "localKeywordsGenerator": { "name": "Local Keywords Generator", "description": "Location + service combinations" },
+            "competitorKeywordsAnalyzer": { "name": "Competitor Keywords Analyzer", "description": "Extract keywords from competitor content" },
+            "keywordClusteringTool": { "name": "Keyword Clustering Tool", "description": "Group related keywords by intent" },
+            "seasonalKeywordsGenerator": { "name": "Seasonal Keywords Generator", "description": "Time-sensitive keyword suggestions" }
+          }
+        },
+        "keywordAnalysis": {
+          "title": "Keyword Analysis",
+          "tools": {
+            "keywordDifficultyEstimator": { "name": "Keyword Difficulty Estimator", "description": "Analyze competition based on content" },
+            "searchIntentAnalyzer": { "name": "Search Intent Analyzer", "description": "Categorize keywords by user intent" },
+            "commercialIntentDetector": { "name": "Commercial Intent Detector", "description": "Identify buying-intent keywords" },
+            "keywordOpportunityFinder": { "name": "Keyword Opportunity Finder", "description": "Discover gaps in content strategy" }
+          }
+        }
+      }
+    },
+    "contentPlanningCreation": {
+      "title": "Content Planning & Creation",
+      "subcategories": {
+        "contentIdeasPlanning": {
+          "title": "Content Ideas & Planning",
+          "tools": {
+            "articleIdeasGenerator": { "name": "Article Ideas Generator", "description": "Topic suggestions from keywords" },
+            "contentGapAnalyzer": { "name": "Content Gap Analyzer", "description": "Find missing topics in your niche" },
+            "trendingTopicsGenerator": { "name": "Trending Topics Generator", "description": "Current popular subjects" },
+            "faqGenerator": { "name": "FAQ Generator", "description": "Common questions for any topic" },
+            "contentBriefCreator": { "name": "Content Brief Creator", "description": "Detailed writing instructions" },
+            "topicClusterPlanner": { "name": "Topic Cluster Planner", "description": "Pillar content strategies" },
+            "contentAngleGenerator": { "name": "Content Angle Generator", "description": "Unique perspectives on topics" }
+          }
+        },
+        "contentStructure": {
+          "title": "Content Structure",
+          "tools": {
+            "blogOutlineGenerator": { "name": "Blog Outline Generator", "description": "Detailed article structures" },
+            "headingGenerator": { "name": "Heading Generator", "description": "H2, H3 suggestions for topics" },
+            "tableOfContentsCreator": { "name": "Table of Contents Creator", "description": "Structured content navigation" },
+            "introductionGenerator": { "name": "Introduction Generator", "description": "Engaging article openings" },
+            "conclusionGenerator": { "name": "Conclusion Generator", "description": "Strong article endings" },
+            "subheadingOptimizer": { "name": "Subheading Optimizer", "description": "Improve existing headings" }
+          }
+        },
+        "contentWritingEnhancement": {
+          "title": "Content Writing & Enhancement",
+          "tools": {
+            "seoArticleWriter": { "name": "SEO Article Writer", "description": "Full article generation" },
+            "contentExpander": { "name": "Content Expander", "description": "Extend existing content" },
+            "contentParaphraser": { "name": "Content Paraphraser", "description": "Rewrite content for uniqueness" },
+            "paragraphGenerator": { "name": "Paragraph Generator", "description": "Topic-specific paragraphs" },
+            "bulletPointGenerator": { "name": "Bullet Point Generator", "description": "Convert text to lists" },
+            "contentSummarizer": { "name": "Content Summarizer", "description": "Create summaries from long content" },
+            "contentToneAdjuster": { "name": "Content Tone Adjuster", "description": "Match brand voice and style" }
+          }
+        }
+      }
+    },
+    "contentOptimizationTools": {
+      "title": "Content Optimization Tools",
+      "subcategories": {
+        "textAnalysisImprovement": {
+          "title": "Text Analysis & Improvement",
+          "tools": {
+            "readabilityOptimizer": { "name": "Readability Optimizer", "description": "Simplify complex content" },
+            "keywordDensityOptimizer": { "name": "Keyword Density Optimizer", "description": "Balance keyword usage" },
+            "contentQualityScorer": { "name": "Content Quality Scorer", "description": "Rate content based on E-A-T" },
+            "duplicateContentDetector": { "name": "Duplicate Content Detector", "description": "Identify similar content sections" },
+            "contentFreshnessAnalyzer": { "name": "Content Freshness Analyzer", "description": "Suggest content updates" },
+            "eatContentEnhancer": { "name": "E-A-T Content Enhancer", "description": "Improve expertise, authority, trust" }
+          }
+        },
+        "seoContentAnalysis": {
+          "title": "SEO Content Analysis",
+          "tools": {
+            "contentVsKeywordMatcher": { "name": "Content vs Keyword Matcher", "description": "Align content with target keywords" },
+            "topicCoverageAnalyzer": { "name": "Topic Coverage Analyzer", "description": "Ensure comprehensive topic coverage" },
+            "semanticAnalysisTool": { "name": "Semantic Analysis Tool", "description": "Check content relevance" },
+            "contentCompetitorComparison": { "name": "Content Competitor Comparison", "description": "Compare against top-ranking content" },
+            "serpContentAnalyzer": { "name": "SERP Content Analyzer", "description": "Analyze top 10 results for insights" }
+          }
+        }
+      }
+    },
+    "contentStrategyTools": {
+      "title": "Content Strategy Tools",
+      "subcategories": {
+        "competitiveAnalysis": {
+          "title": "Competitive Analysis",
+          "tools": {
+            "competitorContentAnalyzer": { "name": "Competitor Content Analyzer", "description": "Study competitor strategies" },
+            "contentPerformancePredictor": { "name": "Content Performance Predictor", "description": "Estimate content success" },
+            "advancedTrendAnalysis": { "name": "Advanced Trend Analysis", "description": "Identify, analyze, and predict content trends with real-time insights." },
+            "marketResearchGenerator": { "name": "Market Research Generator", "description": "Industry insights for content" }
+          }
+        },
+        "contentPlanning": {
+          "title": "Content Planning",
+          "tools": {
+            "editorialCalendarGenerator": { "name": "Editorial Calendar Generator", "description": "Content scheduling suggestions" },
+            "contentSeriesPlanner": { "name": "Content Series Planner", "description": "Multi-part content strategies" },
+            "repurposingIdeasGenerator": { "name": "Repurposing Ideas Generator", "description": "Transform content across formats" },
+            "contentUpdateScheduler": { "name": "Content Update Scheduler", "description": "Maintenance recommendations" }
+          }
+        }
+      }
+    },
+    "specializedContentGenerators": {
+      "title": "Specialized Content Generators",
+      "subcategories": {
+        "industrySpecificGenerators": {
+          "title": "Industry-Specific Generators",
+          "tools": {
+            "ecommerceProductDescriptionGenerator": { "name": "E-commerce Product Description Generator", "description": "E-commerce optimized descriptions" },
+            "servicePageContentGenerator": { "name": "Service Page Content Generator", "description": "Local business content" },
+            "aboutPageGenerator": { "name": "About Page Generator", "description": "Company description content" },
+            "landingPageCopyGenerator": { "name": "Landing Page Copy Generator", "description": "Conversion-focused content" },
+            "emailSubjectLineGenerator": { "name": "Email Subject Line Generator", "description": "Email marketing optimization" },
+            "socialMediaCaptionGenerator": { "name": "Social Media Caption Generator", "description": "Platform-specific content" },
+            "pressReleaseGenerator": { "name": "Press Release Generator", "description": "News announcement content" }
+          }
+        },
+        "formatSpecificTools": {
+          "title": "Format-Specific Tools",
+          "tools": {
+            "howToGuideGenerator": { "name": "How-to Guide Generator", "description": "Step-by-step instructions" },
+            "listArticleGenerator": { "name": "List Article Generator", "description": "Listicle content creation" },
+            "comparisonArticleGenerator": { "name": "Comparison Article Generator", "description": "\"A vs B\" content" },
+            "reviewArticleGenerator": { "name": "Review Article Generator", "description": "Product/service reviews" },
+            "caseStudyGenerator": { "name": "Case Study Generator", "description": "Success story content" },
+            "interviewQuestionsGenerator": { "name": "Interview Questions Generator", "description": "Expert interview prep" }
+          }
+        }
+      }
+    },
+    "technicalContentTools": {
+      "title": "Technical Content Tools",
+      "subcategories": {
+        "schemaStructuredData": {
+          "title": "Schema & Structured Data",
+          "tools": {
+            "faqSchemaGenerator": { "name": "FAQ Schema Generator", "description": "Generate JSON-LD for frequently asked questions to enhance SERP visibility." },
+            "howToSchemaGenerator": { "name": "How-to Schema Generator", "description": "Create step-by-step instructional content in schema format for tutorials." },
+            "reviewSchemaGenerator": { "name": "Review Schema Generator", "description": "Generate markup for reviews including ratings to boost CTR with stars." },
+            "articleSchemaGenerator": { "name": "Article Schema Generator", "description": "Build schema for blog posts and news to appear as rich cards." },
+            "recipeSchemaGenerator": { "name": "Recipe Schema Generator", "description": "Structured data for recipes including ingredients, cooking time, and calories." },
+            "productSchemaGenerator": { "name": "Product Schema Generator", "description": "Markup product info like price and availability for e-commerce pages." },
+            "eventSchemaGenerator": { "name": "Event Schema Generator", "description": "Create structured data for concerts, webinars, and online events." },
+            "localBusinessSchemaGenerator": { "name": "Local Business Schema Generator", "description": "Generate structured data for local businesses, including hours and address." },
+            "jobPostingSchemaGenerator": { "name": "Job Posting Schema Generator", "description": "Schema for job listings to be included in Google for Jobs results." },
+            "courseSchemaGenerator": { "name": "Course Schema Generator", "description": "Markup for educational content or online training courses." },
+            "videoSchemaGenerator": { "name": "Video Schema Generator", "description": "Add videoObject data including thumbnail, upload date, and duration." },
+            "personSchemaGenerator": { "name": "Person Schema Generator", "description": "Structured data for authors and public figures to enhance E-E-A-T signals." }
+          }
+        },
+        "optimizationTools": {
+          "title": "Optimization Tools",
+          "tools": {
+            "altTextGenerator": { "name": "Alt Text Generator", "description": "Image description optimization" },
+            "captionGenerator": { "name": "Caption Generator", "description": "Image and video captions" },
+            "titleTagVariations": { "name": "Title Tag Variations", "description": "Multiple title options" },
+            "internalLinkAnchorText": { "name": "Internal Link Anchor Text", "description": "Contextual link text suggestions" }
+          }
+        }
+      }
+    },
+    "creativeAdvancedAiTools": {
+      "title": "Creative & Advanced AI Tools",
+      "subcategories": {
+        "personalizationEngagement": {
+          "title": "Personalization & Engagement",
+          "tools": {
+            "audienceSpecificRewriter": { "name": "Audience-specific Rewriter", "description": "Adapt content for different audiences" },
+            "localizationAssistant": { "name": "Localization Assistant", "description": "Adapt content for different regions" },
+            "storyGenerator": { "name": "Story Generator", "description": "Narrative elements for content" }
+          }
+        },
+        "engagementInteractionTools": {
+          "title": "Engagement & Interaction Tools",
+          "tools": {
+            "icebreakerQuestionGenerator": { "name": "Icebreaker Question Generator", "description": "Great for starting conversations in communities or team settings" },
+            "hashtagSuggestionTool": { "name": "Hashtag Suggestion Tool", "description": "Generate optimized hashtags for better reach" },
+            "contentHookGenerator": { "name": "Content Hook Generator", "description": "Create scroll-stopping opening lines for posts or videos" },
+            "callToActionPhraseGenerator": { "name": "Call-to-Action (CTA) Phrase Generator", "description": "High-converting prompts like “Try now,” “Tell us below,” etc." },
+            "userPollAnalyzer": { "name": "User Poll Analyzer", "description": "Analyze poll results and suggest next content steps" },
+            "communityPollScheduler": { "name": "Community Poll Scheduler", "description": "Plan and schedule weekly polls with auto-generated questions" },
+            "engagementCaptionGenerator": { "name": "Engagement Caption Generator", "description": "Write captions that invite comments and shares" },
+            "storyInteractionIdeasGenerator": { "name": "Story Interaction Ideas Generator", "description": "Suggestions for interactive Instagram/Facebook stories (polls, sliders, Q&As)" },
+            "reactionEmojiGenerator": { "name": "Reaction Emoji Generator", "description": "Suggest matching emojis for emotional tone & engagement" },
+            "audienceQ&AGenerator": { "name": "Audience Q&A Generator", "description": "Create engaging questions for live or AMA sessions" }
+          }
+        }
+      }
+    }
+  }
+}
